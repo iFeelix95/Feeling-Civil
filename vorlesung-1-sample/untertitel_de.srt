@@ -1,0 +1,31 @@
+1
+00:00:01,000 --> 00:00:08,813
+Kapitel drei: die Bewegungsgleichung. Unser Ziel ist eine einzige Gleichung, die beschreibt, wie sich die Decke zu jedem Zeitpunkt bewegt.
+
+2
+00:00:09,563 --> 00:00:19,519
+Dafür schneiden wir die Decke frei. Von außen wirkt die zeitabhängige Last p(t). Dagegen halten zwei Kräfte: die Rückstellkraft der Stützen und die Dämpfungskraft.
+
+3
+00:00:20,269 --> 00:00:31,780
+Die Auslenkung u zählen wir nach rechts positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.
+
+4
+00:00:32,530 --> 00:00:44,897
+Jetzt fehlen uns noch die beiden inneren Kräfte. Bei linear-elastischem Verhalten ist die Federkraft proportional zur Auslenkung. Und bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.
+
+5
+00:00:45,647 --> 00:00:53,284
+Das setzen wir ein und stellen um. Alles, was von der Struktur selbst kommt, steht links. Die äußere Last bleibt rechts.
+
+6
+00:00:54,034 --> 00:01:01,757
+Das ist die Bewegungsgleichung des Einmassenschwingers: eine lineare Differentialgleichung zweiter Ordnung mit konstanten Koeffizienten.
+
+7
+00:01:02,507 --> 00:01:16,514
+Ein typischer Fehler steckt in den Richtungen. Die Federkraft zeigt immer zur Ruhelage. Die Dämpfungskraft zeigt immer gegen die Bewegung. Schwingt die Decke gerade zurück zur Mitte, sind die beiden also entgegengesetzt.
+
+8
+00:01:17,264 --> 00:01:24,296
+Halte kurz an und überlege: Wo im Schwingungszyklus ist die Federkraft null? Und wo die Dämpfungskraft?

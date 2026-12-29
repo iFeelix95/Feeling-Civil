@@ -1,0 +1,9 @@
+// node render.js [--still ordner t1 t2 ...]  |  node render.js  -> build/video.mp4
+const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path');
+const FPS=30,N=4,a=process.argv.slice(2);
+(async()=>{const br=await chromium.launch();const mk=async()=>{const p=await br.newPage();p.on('pageerror',e=>{console.error('PAGE',e.message);process.exitCode=1});await p.addInitScript(()=>{window.HEADLESS=1});await p.goto('file://'+path.resolve('film.html'));await p.evaluate(()=>window.ready);return p};
+const shot=(p,t,q)=>p.evaluate(([t,q])=>{draw(t);return cv.toDataURL('image/jpeg',q).slice(23)},[t,q]).then(s=>Buffer.from(s,'base64'));
+if(a[0]=='--still'){const p=await mk();fs.mkdirSync(a[1],{recursive:true});for(const x of a.slice(2)){const t=/^[a-z]/.test(x)?await p.evaluate(x=>{const[i,f]=x.split(':');return at(i,+(f||0))},x):+x;fs.writeFileSync(`${a[1]}/${x.replace(':','_')}.jpg`,await shot(p,t,.85))}await br.close();return}
+const p0=await mk(),D=await p0.evaluate(()=>DUR),F=Math.round(D*FPS);
+await Promise.all([...Array(N).keys()].map(async i=>{const p=i?await mk():p0,x=Math.floor(F*i/N),y=Math.floor(F*(i+1)/N),ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r',FPS,'-i','-','-vf','scale=in_range=pc:out_range=tv','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-threads','2',`build/p${i}.mp4`],{stdio:['pipe','inherit','inherit']});const done=new Promise(r=>ff.on('close',r));for(let f=x;f<y;f++){if(!ff.stdin.write(await shot(p,f/FPS,.95)))await new Promise(r=>ff.stdin.once('drain',r));if(i==0&&f%300==0)console.log(f,'/',y)}ff.stdin.end();if(await done)throw Error('ffmpeg')}));
+fs.writeFileSync('build/l.txt',[...Array(N).keys()].map(i=>`file p${i}.mp4`).join('\n'));execFileSync('ffmpeg',['-y','-loglevel','error','-f','concat','-i','build/l.txt','-c','copy','build/video.mp4']);await br.close();console.log('fertig',F)})();
