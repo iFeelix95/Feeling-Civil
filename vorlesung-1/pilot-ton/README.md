@@ -3,3 +3,5 @@ Drei Vertonungen desselben Ausschnitts. `v.py` enthält Stimmen und Texte, `stim
 Bauen: `bash bau.sh A 1.06`, `bash bau.sh B 1.14`, `bash bau.sh C 1.02`, `bash bau.sh D1 1.06`, `bash bau.sh D2 1.08`
 
 D1 und D2: Stimme A mit Cyberpunk-Synthie (108 Schläge pro Minute), D1 mit bisherigem, D2 mit lebendigerem Text.
+
+E1 und E2: dunkle, eigens entworfene Erzählerstimmen mit Mysterium-Musik (84 Schläge pro Minute), `bash bau.sh E1 1.07`, `bash bau.sh E2 1.07`

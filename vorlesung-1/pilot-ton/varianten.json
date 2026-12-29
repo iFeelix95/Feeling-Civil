@@ -5,11 +5,11 @@
   "ref": "Schau mal genau hin, denn hier passiert etwas Spannendes. Der Turm wiegt zweihundert Tonnen, und trotzdem schwingt er immer im selben Takt. Warum ist das so? Genau das rechnen wir jetzt zusammen aus.",
   "stimme": "Native German male narrator, about 40 years old, warm, deep, low-pitched voice. Engaged, lively and motivating like a favourite professor on a good day: brisk pace, clear emphasis on key words, curious smile. Natural conversational volume, never shouting. Accent-free standard High German, close-mic studio recording.",
   "text": {
-   "a1": "Wir ziehen diesen Wasserturm mit einem Seil ein kleines Stück zur Seite. Und dann kappen wir das Seil.",
-   "a2": "Der Turm schwingt. Und zwar in einem ganz bestimmten Takt. Ziehen wir stärker, wird der Ausschlag größer. Der Takt bleibt gleich.",
-   "a3": "Woher kennt der Turm seinen Takt? Am Ende dieser Vorlesung kannst du ihn ausrechnen. Du brauchst dafür nur zwei Zahlen.",
-   "j3": "Schritt zwei, die Eigenkreisfrequenz. Hier passieren die meisten Fehler, deshalb rechnen wir in Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend ist hundert. Die Wurzel daraus: zehn Radiant pro Sekunde.",
-   "j4": "Schritt drei, Frequenz und Periode. Zehn durch zwei Pi sind rund eins Komma sechs Hertz. Eine Schwingung dauert also etwa null Komma sechs Sekunden."
+   "a1": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!",
+   "a2": "Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!",
+   "a3": "Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!",
+   "j3": "Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!",
+   "j4": "Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"
   }
  },
  "B": {
@@ -44,11 +44,11 @@
   "ref": "Schau mal genau hin, denn hier passiert etwas Spannendes. Der Turm wiegt zweihundert Tonnen, und trotzdem schwingt er immer im selben Takt. Warum ist das so? Genau das rechnen wir jetzt zusammen aus.",
   "stimme": "Native German male narrator, about 40 years old, warm, deep, low-pitched voice. Engaged, lively and motivating like a favourite professor on a good day: brisk pace, clear emphasis on key words, curious smile. Natural conversational volume, never shouting. Accent-free standard High German, close-mic studio recording.",
   "text": {
-   "a1": "Wir ziehen diesen Wasserturm mit einem Seil ein kleines Stück zur Seite. Und dann kappen wir das Seil.",
-   "a2": "Der Turm schwingt. Und zwar in einem ganz bestimmten Takt. Ziehen wir stärker, wird der Ausschlag größer. Der Takt bleibt gleich.",
-   "a3": "Woher kennt der Turm seinen Takt? Am Ende dieser Vorlesung kannst du ihn ausrechnen. Du brauchst dafür nur zwei Zahlen.",
-   "j3": "Schritt zwei, die Eigenkreisfrequenz. Hier passieren die meisten Fehler, deshalb rechnen wir in Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend ist hundert. Die Wurzel daraus: zehn Radiant pro Sekunde.",
-   "j4": "Schritt drei, Frequenz und Periode. Zehn durch zwei Pi sind rund eins Komma sechs Hertz. Eine Schwingung dauert also etwa null Komma sechs Sekunden."
+   "a1": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!",
+   "a2": "Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!",
+   "a3": "Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!",
+   "j3": "Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!",
+   "j4": "Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"
   },
   "stimme_von": "A"
  },
@@ -65,5 +65,33 @@
    "j4": "Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"
   },
   "stimme_von": "A"
+ },
+ "E1": {
+  "name": "Der Geschichtenerzähler",
+  "wahl": 3,
+  "ref": "Es gibt ein Geheimnis, das in jedem Bauwerk verborgen liegt. Man sieht es nicht. Man hört es nicht. Doch wenn der Wind kommt, dann erwacht es. Und wer es kennt, der versteht, warum Türme schwingen.",
+  "stimme": "Native German male storyteller, about 65 years old, very deep, dark, resonant bass voice with a slightly gravelly, weathered timbre. Mysterious, wise and commanding, like the narrator of an epic tale. Speaks with quiet intensity and suspense, deliberate emphasis, dramatic dynamics, never sleepy or monotone. Close-mic studio recording, clear standard High German.",
+  "text": {
+   "a1": "Ein Wasserturm. Zweihundert Tonnen, hoch über dem Boden. Wir ziehen ihn mit einem Seil zur Seite. Und dann kappen wir das Seil.",
+   "a2": "Er schwingt. Und nun geschieht etwas Seltsames: Ziehen wir stärker, schwingt er weiter aus. Doch der Takt bleibt immer gleich.",
+   "a3": "Woher kennt der Turm seinen Takt? Das Geheimnis steckt tief in ihm. Und um es zu lüften, brauchst du nur zwei Zahlen.",
+   "j3": "Doch Vorsicht, hier lauert eine Falle: die Einheiten. Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Und die Wurzel daraus: zehn Radiant pro Sekunde.",
+   "j4": "Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Das ist er: der verborgene Takt unseres Turms."
+  },
+  "stimme_von": "E"
+ },
+ "E2": {
+  "name": "Der Geschichtenerzähler",
+  "wahl": 2,
+  "ref": "Es gibt ein Geheimnis, das in jedem Bauwerk verborgen liegt. Man sieht es nicht. Man hört es nicht. Doch wenn der Wind kommt, dann erwacht es. Und wer es kennt, der versteht, warum Türme schwingen.",
+  "stimme": "Native German male storyteller, about 65 years old, very deep, dark, resonant bass voice with a slightly gravelly, weathered timbre. Mysterious, wise and commanding, like the narrator of an epic tale. Speaks with quiet intensity and suspense, deliberate emphasis, dramatic dynamics, never sleepy or monotone. Close-mic studio recording, clear standard High German.",
+  "text": {
+   "a1": "Ein Wasserturm. Zweihundert Tonnen, hoch über dem Boden. Wir ziehen ihn mit einem Seil zur Seite. Und dann kappen wir das Seil.",
+   "a2": "Er schwingt. Und nun geschieht etwas Seltsames: Ziehen wir stärker, schwingt er weiter aus. Doch der Takt bleibt immer gleich.",
+   "a3": "Woher kennt der Turm seinen Takt? Das Geheimnis steckt tief in ihm. Und um es zu lüften, brauchst du nur zwei Zahlen.",
+   "j3": "Doch Vorsicht, hier lauert eine Falle: die Einheiten. Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Und die Wurzel daraus: zehn Radiant pro Sekunde.",
+   "j4": "Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Das ist er: der verborgene Takt unseres Turms."
+  },
+  "stimme_von": "E"
  }
 }

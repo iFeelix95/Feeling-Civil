@@ -23,4 +23,16 @@ V["D2"]={**V["A"],"name":"Cyberpunk, lebendiger Text","stimme_von":"A","text":{
 "a3":"Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!",
 "j3":"Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!",
 "j4":"Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"}}
+V["E"]={"name":"Der Geschichtenerzähler","wahl":1,
+"ref":"Es gibt ein Geheimnis, das in jedem Bauwerk verborgen liegt. Man sieht es nicht. Man hört es nicht. Doch wenn der Wind kommt, dann erwacht es. Und wer es kennt, der versteht, warum Türme schwingen.",
+"stimme":"Native German male storyteller, about 65 years old, very deep, dark, resonant bass voice with a slightly gravelly, weathered timbre. Mysterious, wise and commanding, like the narrator of an epic tale. Speaks with quiet intensity and suspense, deliberate emphasis, dramatic dynamics, never sleepy or monotone. Close-mic studio recording, clear standard High German.",
+"text":{
+"a1":"Ein Wasserturm. Zweihundert Tonnen, hoch über dem Boden. Wir ziehen ihn mit einem Seil zur Seite. Und dann kappen wir das Seil.",
+"a2":"Er schwingt. Und nun geschieht etwas Seltsames: Ziehen wir stärker, schwingt er weiter aus. Doch der Takt bleibt immer gleich.",
+"a3":"Woher kennt der Turm seinen Takt? Das Geheimnis steckt tief in ihm. Und um es zu lüften, brauchst du nur zwei Zahlen.",
+"j3":"Doch Vorsicht, hier lauert eine Falle: die Einheiten. Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Und die Wurzel daraus: zehn Radiant pro Sekunde.",
+"j4":"Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Das ist er: der verborgene Takt unseres Turms."}}
+e=V.pop("E")
+V["E1"]={**e,"stimme_von":"E","wahl":3}
+V["E2"]={**e,"stimme_von":"E","wahl":2}
 json.dump(V,open("varianten.json","w"),ensure_ascii=False,indent=1)

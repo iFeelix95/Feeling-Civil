@@ -5,7 +5,7 @@ SR=48000;k=sys.argv[1];S=k[0];TL=json.loads(re.search(r"=(.*);",open(f"{k}/timel
 def w(i,s):
     c=C[i];return next(c["start"]+f*(c["end"]-c["start"]) for a,f in c["w"] if a.lower().startswith(s))
 snap=w("a1","kappen")+.25;calc=C["j1"]["start"]-.55;res=w("j3","zehn");fin=w("j4","schwingung")
-BPM={"A":104,"B":124,"C":112,"D":108}[S];b=60/BPM;bar=4*b;t0=snap%bar-bar
+BPM={"A":104,"B":124,"C":112,"D":108,"E":84}[S];b=60/BPM;bar=4*b;t0=snap%bar-bar
 hz=lambda m:440*2**((m-69)/12);T=lambda d:np.arange(int(d*SR))/SR
 F=lambda x,f,ty="low",o=2:sosfilt(butter(o,f,ty,fs=SR,output="sos"),x)
 L=np.zeros(N+SR*6);Rr=np.zeros(N+SR*6)
@@ -94,6 +94,38 @@ if S=="D":
         for m,d in ms:put(blade(m,min(d*1.25,max(.3,D-t))),t,.055);put(blade(m-12,min(d*1.25,max(.3,D-t))),t,.035);t+=d
     # Tiefer Abwärts-Drop beim Kappen
     q=T(1.5);put(np.tanh(2*np.sin(2*np.pi*np.cumsum(38+150*np.exp(-q*5))/SR))*np.exp(-q*2.4),snap,.38)
+# --- E: Mysterium (d-Moll mit phrygischer Färbung): tiefer Bordun, dunkle Streicher, Glocken, Herzschlag
+if S=="E":
+    def streicher(m,d):
+        q=T(d);y=np.zeros(len(q))
+        for c,p in((.996,.0),(1.0,1.9),(1.005,4.1)):
+            ph=2*np.pi*np.cumsum(hz(m)*c*(1+.0025*np.sin(2*np.pi*(4.6+p*.15)*q+p)*np.minimum(1,q/1.5)))/SR;y+=sum(np.sin(ph*i+p*i)/i for i in range(1,16) if hz(m)*i<6000)
+        u=.5-.5*np.cos(2*np.pi*q/d);return (F(y,600)*(1-u)+F(y,1500)*u)*np.minimum(1,q/1.1)*np.clip((d-q)/1.2,0,1)
+    def pizz(m):q=T(.5);return F(saw(hz(m),q,14),1300)*np.exp(-q*11)*np.minimum(1,q*400)
+    def glocke(m,d=3.2):q=T(d);return sum(a*np.sin(2*np.pi*hz(m)*h*q+.4*h)*np.exp(-q*z) for a,h,z in((1,1,1.5),(.55,2.76,2.6),(.3,5.4,4.5),(.35,.5,1.2)))*np.minimum(1,q*250)
+    q=T(.5);herz=np.sin(2*np.pi*(44*q+5*(1-np.exp(-q*26))))*np.exp(-q*8)*np.minimum(1,q*300)
+    q=T(2.8);taiko=np.sin(2*np.pi*(49*q+6*(1-np.exp(-q*16))))*np.exp(-q*2.6)+.3*F(r.normal(size=len(q)),420)*np.exp(-q*14)
+    dq=T(D+2);bordun=sum(a*np.sin(2*np.pi*f*dq+.7*np.sin(2*np.pi*.07*dq*k+k)) for k,(a,f) in enumerate(((1,36.71),(.8,73.42),(.35,110.1),(.22,146.8),(.10,220.2)),1))*np.minimum(1,dq/1.5)
+    put(bordun,0,.085);hauch=F(r.normal(size=len(dq)),[250,900],"band")*(.5+.5*np.sin(2*np.pi*dq/9.5));put(hauch,0,.035,.4);put(np.roll(hauch,SR*3),0,.035,-.4)
+    CH=[[50,57,62,65],[51,55,58,63],[50,53,58,62],[49,52,57,64]];ST=[62,69,65,68,62,70,69,65]
+    for n in range(nb):
+        B=t0+n*bar;l=lvl(max(0,B+.05))
+        if B>D-.8:continue
+        for i,m in enumerate(CH[n%4]):put(streicher(m,min(bar*1.35,D-B+1)),B-.3,.030 if l!=1 else .021,(i-1.5)*.5)
+        for s in range(8):
+            t=B+s*b/2;l=lvl(t)
+            if t<0 or t>D-1 or snap-b<t<snap-.02:continue
+            # Ostinato treibt voran, damit Dunkel nicht müde wird
+            put(pizz(CH[n%4][0]+(12 if s in(3,6) else 0)),t,(.17 if s%4==0 else .11)*(1 if l else .8),-.25)
+            if l>=2:put(pizz(CH[n%4][[1,2,3,2,1,3,2,1][s]]+12),t+b/4,.055,.4)
+            if s%4==0:put(herz,t,.42);put(herz,t+b*.36,.26)
+            if l>=2 and s==0:put(taiko,t,.5 if n%2==0 else .3)
+            if s%2==0:put(tick,t,.05,.5)
+            if s in((2,5) if n%2 else (2,)):
+                m=ST[(n*2+s)%8]+12;[put(glocke(m),t+e*b*.75,.045*g_,p_) for e,(g_,p_) in enumerate(((1,.3),(.4,-.6),(.18,.6)))]
+    for t,ms in((C["a3"]["end"]-.1,(74,77,76)),(C["j4"]["end"]-.05,(74,77,81))):
+        for j,m in enumerate(ms):put(glocke(m),t+j*b*.5,.085,(j-1)*.4)
+    q=T(3.5);put(np.sin(2*np.pi*np.cumsum(30+70*np.exp(-q*4))/SR)*np.exp(-q*1.3),snap,.55)
 # --- Effekte auf den Schnitt
 fx=[np.zeros(N+SR*6)]
 def fxp(x,t,g):j=max(0,int(t*SR));x=x[:len(fx[0])-j];fx[0][j:j+len(x)]+=x*g
@@ -106,7 +138,7 @@ fxp(woosh(),C["a3"]["start"]-.45,.22);fxp(woosh(),calc-.25,.25)
 def ding(m):q=T(1.4);return sum(a*np.sin(2*np.pi*hz(m)*h*q)*np.exp(-q*z) for a,h,z in((1,1,4),(.5,2.0,6),(.25,3.01,9)))
 pop=lambda:(lambda q:np.sin(2*np.pi*(420*q+900*q*q))*np.exp(-q*38))(T(.12))
 for t in(w("a3","zwei"),w("a3","zwei")+.45,w("j3","zwanzig"),w("j4","zehn")):fxp(pop(),t-.05,.22)
-fxp(ding(81 if S not in "CD" else 74),res,.10);fxp(ding(88 if S not in "CD" else 81),fin,.10)
+fxp(ding(81 if S not in "CDE" else 74),res,.10);fxp(ding(88 if S not in "CDE" else 81),fin,.10)
 # --- Raum, Ducking, Mischung
 h=np.exp(-T(1.1)*6)*r.normal(size=int(1.1*SR));h/=np.sqrt((h**2).sum());h=F(h,5000)
 M=[]
@@ -123,7 +155,7 @@ for i,c in C.items():
     x,sr=sf.read(f"{k}/build/v/{i}.wav");x=resample_poly(x,SR,sr);x=F(x,80,"high");x=x+.35*F(x,3200,"high") # Präsenz
     a=np.abs(x)>.02;x*=.13/np.sqrt((x[a]**2).mean());x=np.tanh(x*2.2)/2.2*1.12;j=int(c["start"]*SR);vo[j:j+len(x)]+=x
 vo=vo[:N];e=np.convolve((np.abs(vo[::48])>.012).astype(float),np.ones(220)/220,"same");e=np.interp(np.arange(N),np.arange(len(e))*48,np.clip(e*2.2,0,1));e=F(e,6,o=1)
-g0={"A":.075,"B":.075,"C":.080,"D":.080}[S]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
+g0={"A":.075,"B":.075,"C":.080,"D":.080,"E":.080}[S]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
 f=np.ones(N);f[-int(1.2*SR):]=np.linspace(1,0,int(1.2*SR))
 out=np.array([vo+m*g0*duck+fx[0][:N]*.8*(1-.25*e) for m in M])*f;out*=.93/max(.93,np.abs(out).max());sf.write(f"{k}/build/mix.wav",out.T,SR)
 z=e>.9;rm=lambda x:20*np.log10(np.sqrt((x**2).mean()));print(k,"Stimme",round(rm(vo[z]),1),"dB, Musik darunter",round(rm((M[0]*g0*duck)[z]),1),"dB, Musik frei",round(rm((M[0]*g0)[e<.1]),1),"dB; snap",round(snap,2),"calc",round(calc,2))
