@@ -20,7 +20,7 @@ Der echte Turm besteht aus Beton, Stahl und Wasser. Müssen wir das alles berech
 
 Wo sitzt die Masse? Fast komplett oben im Behälter! Also fassen wir sie in einem einzigen Punkt zusammen: der Masse m.
 
-Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Ihre Steifigkeit k sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.
+Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Sie hat die Steifigkeit k. Und die sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.
 
 Jetzt fehlt noch etwas, denn jede Schwingung klingt irgendwann ab. Dafür kommt ein Dämpfer dazu, mit der Konstante c.
 
@@ -92,7 +92,7 @@ Was sagt uns das? Steifer heißt schneller. Schwerer heißt langsamer. Und wie s
 
 *Bild: Zwei Startarten nebeneinander: loslassen und anstoßen. Danach Zeiger im Kreis, der die Kurve abrollt*
 
-Aber wie groß wird der Ausschlag? Das entscheidet der Start, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.
+Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.
 
 Loslassen aus der Ruhe? Das ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage? Das ergibt einen reinen Sinus, mit der Amplitude v null durch omega.
 

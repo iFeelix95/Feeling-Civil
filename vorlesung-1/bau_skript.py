@@ -7,7 +7,7 @@ K=[("Einstieg","Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite 
 ("Das Modell","Der Turm wird Schritt für Schritt zum Modell: Masse orange, Steifigkeit blau, Dämpfung rot",[
 "Der echte Turm besteht aus Beton, Stahl und Wasser. Müssen wir das alles berechnen? Nein! Wir suchen das einfachste Modell, das sein Verhalten noch richtig beschreibt.",
 "Wo sitzt die Masse? Fast komplett oben im Behälter! Also fassen wir sie in einem einzigen Punkt zusammen: der Masse m.",
-"Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Ihre Steifigkeit k sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.",
+"Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Sie hat die Steifigkeit k. Und die sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.",
 "Jetzt fehlt noch etwas, denn jede Schwingung klingt irgendwann ab. Dafür kommt ein Dämpfer dazu, mit der Konstante c.",
 "Und das Schöne ist: Um die Lage der Masse zu beschreiben, genügt eine einzige Größe, die horizontale Verschiebung u! Das nennen wir einen Freiheitsgrad. Und das ganze Modell heißt Einmassenschwinger."]),
 ("Die Steifigkeit","Kragarm mit Kraft an der Spitze, daneben ein Rahmen. Formeln: k = 3EI/h³ und k = 24EI/h³",[
@@ -37,7 +37,7 @@ K=[("Einstieg","Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite 
 "Und das ist es, das wichtigste Ergebnis dieser Vorlesung! Die Eigenkreisfrequenz ist die Wurzel aus k durch m.",
 "Was sagt uns das? Steifer heißt schneller. Schwerer heißt langsamer. Und wie stark wir am Anfang ziehen? Das kommt in der Formel gar nicht vor!"]),
 ("Anfangsbedingungen","Zwei Startarten nebeneinander: loslassen und anstoßen. Danach Zeiger im Kreis, der die Kurve abrollt",[
-"Aber wie groß wird der Ausschlag? Das entscheidet der Start, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.",
+"Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.",
 "Loslassen aus der Ruhe? Das ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage? Das ergibt einen reinen Sinus, mit der Amplitude v null durch omega.",
 "Und wenn beides zugleich passiert? Dann addieren sich die zwei Anteile wieder zu einer einzigen Schwingung! Ihre Amplitude liefert ein alter Bekannter, der Satz des Pythagoras: die Wurzel aus u null Quadrat plus v null durch omega im Quadrat."]),
 ("Omega, f und T","Zeiger dreht sich, daneben die Schwingung des Turms. ω, f und T werden an der Kurve abgemessen",[
@@ -75,7 +75,7 @@ SAY={"c1":[("Baustatik","Bau-Statik")]}
 for i in("j2","j7","l1","m2"):SAY[i]=[("Kilonewtonmeter","Kilo-Njuten-Meter"),("Kilonewton","Kilo-Njuten")]
 SAY["m2"]=[("Kilonewton","Kilo-Newton")]
 SAY["j2"]+=[("E I durch h hoch drei","E I, durch Ha hoch drei")]
-SEED={}
+SEED={"b3":2,"h1":2}
 for x in S:
     if x["id"] in SAY:
         x["say"]=x["t"]

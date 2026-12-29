@@ -93,5 +93,33 @@
    "j4": "Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Das ist er: der verborgene Takt unseres Turms."
   },
   "stimme_von": "E"
+ },
+ "G1": {
+  "name": "Staunen, geheimnisvoll",
+  "wahl": 2,
+  "ref": "Schau mal genau hin, denn hier passiert etwas Spannendes. Der Turm wiegt zweihundert Tonnen, und trotzdem schwingt er immer im selben Takt. Warum ist das so? Genau das rechnen wir jetzt zusammen aus.",
+  "stimme": "Native German male narrator, about 40 years old, warm, deep, low-pitched voice. Engaged, lively and motivating like a favourite professor on a good day: brisk pace, clear emphasis on key words, curious smile. Natural conversational volume, never shouting. Accent-free standard High German, close-mic studio recording.",
+  "text": {
+   "a1": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!",
+   "a2": "Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!",
+   "a3": "Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!",
+   "j3": "Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!",
+   "j4": "Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"
+  },
+  "stimme_von": "A"
+ },
+ "G2": {
+  "name": "Staunen, heller",
+  "wahl": 2,
+  "ref": "Schau mal genau hin, denn hier passiert etwas Spannendes. Der Turm wiegt zweihundert Tonnen, und trotzdem schwingt er immer im selben Takt. Warum ist das so? Genau das rechnen wir jetzt zusammen aus.",
+  "stimme": "Native German male narrator, about 40 years old, warm, deep, low-pitched voice. Engaged, lively and motivating like a favourite professor on a good day: brisk pace, clear emphasis on key words, curious smile. Natural conversational volume, never shouting. Accent-free standard High German, close-mic studio recording.",
+  "text": {
+   "a1": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!",
+   "a2": "Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!",
+   "a3": "Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!",
+   "j3": "Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!",
+   "j4": "Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!"
+  },
+  "stimme_von": "A"
  }
 }

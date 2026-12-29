@@ -35,4 +35,5 @@ V["E"]={"name":"Der Geschichtenerzähler","wahl":1,
 e=V.pop("E")
 V["E1"]={**e,"stimme_von":"E","wahl":3}
 V["E2"]={**e,"stimme_von":"E","wahl":2}
+for x,n in(("G1","Staunen, geheimnisvoll"),("G2","Staunen, heller")):V[x]={**V["D2"],"name":n}
 json.dump(V,open("varianten.json","w"),ensure_ascii=False,indent=1)

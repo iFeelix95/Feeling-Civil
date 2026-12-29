@@ -27,7 +27,8 @@
 {
 "id": "b3",
 "kap": "Das Modell",
-"t": "Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Ihre Steifigkeit k sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten."
+"t": "Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Sie hat die Steifigkeit k. Und die sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.",
+"seed": 2
 },
 {
 "id": "b4",
@@ -148,7 +149,8 @@
 {
 "id": "h1",
 "kap": "Anfangsbedingungen",
-"t": "Aber wie groß wird der Ausschlag? Das entscheidet der Start, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null."
+"t": "Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.",
+"seed": 2
 },
 {
 "id": "h2",

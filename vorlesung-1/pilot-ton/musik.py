@@ -5,7 +5,7 @@ SR=48000;k=sys.argv[1];S=k[0];TL=json.loads(re.search(r"=(.*);",open(f"{k}/timel
 def w(i,s):
     c=C[i];return next(c["start"]+f*(c["end"]-c["start"]) for a,f in c["w"] if a.lower().startswith(s))
 snap=w("a1","kappen")+.25;calc=C["j1"]["start"]-.55;res=w("j3","zehn");fin=w("j4","schwingung")
-BPM={"A":104,"B":124,"C":112,"D":108,"E":84}[S];b=60/BPM;bar=4*b;t0=snap%bar-bar
+BPM={"A":104,"B":124,"C":112,"D":108,"E":84,"G":{"G1":76,"G2":88}.get(k)}[S];b=60/BPM;bar=4*b;t0=snap%bar-bar
 hz=lambda m:440*2**((m-69)/12);T=lambda d:np.arange(int(d*SR))/SR
 F=lambda x,f,ty="low",o=2:sosfilt(butter(o,f,ty,fs=SR,output="sos"),x)
 L=np.zeros(N+SR*6);Rr=np.zeros(N+SR*6)
@@ -126,6 +126,45 @@ if S=="E":
     for t,ms in((C["a3"]["end"]-.1,(74,77,76)),(C["j4"]["end"]-.05,(74,77,81))):
         for j,m in enumerate(ms):put(glocke(m),t+j*b*.5,.085,(j-1)*.4)
     q=T(3.5);put(np.sin(2*np.pi*np.cumsum(30+70*np.exp(-q*4))/SR)*np.exp(-q*1.3),snap,.55)
+# --- G: Staunen. Warme Flächen, Marimba, Glockenspiel, Filzklavier, Streicher. Kein Schlagzeug, kein laufender Bass.
+if S=="G":
+    dk=k=="G1" # G1 geheimnisvoll (d-Moll), G2 heller (F-Dur)
+    def warm(m,d):
+        q=T(d);y=sum(a*np.sin(2*np.pi*hz(m)*h*c*q+p+.6*np.sin(2*np.pi*.23*q+p)) for a,h in((1,1),(.42,2),(.2,3),(.09,4)) for c,p in((.9975,0),(1,2.1),(1.0025,4.2)));return y*np.minimum(1,q/1.6)**1.5*np.clip((d-q)/1.8,0,1)
+    def geige(m,d):
+        q=T(d);y=np.zeros(len(q))
+        for c,p in((.9965,.2),(1,1.9),(1.004,4.1)):
+            ph=2*np.pi*np.cumsum(hz(m)*c*(1+.0024*np.sin(2*np.pi*(4.9+p*.13)*q+p)*np.minimum(1,q/1.2)))/SR;y+=sum(np.sin(ph*i+p*i)/i for i in range(1,14) if hz(m)*i<7000)
+        return F(y,1900)*np.minimum(1,q/(d*.55))**1.4*np.clip((d-q)/(d*.4),0,1)
+    def marimba(m):q=T(.9);f=hz(m);return (np.sin(2*np.pi*f*q)*np.exp(-q*6)+.22*np.sin(2*np.pi*3.93*f*q)*np.exp(-q*22)+.06*np.sin(2*np.pi*9.2*f*q)*np.exp(-q*50))*np.minimum(1,q*350)
+    def spiel(m):q=T(2.6);f=hz(m);return (np.sin(2*np.pi*f*q)*np.exp(-q*2.1)+.35*np.sin(2*np.pi*2.756*f*q)*np.exp(-q*5)+.12*np.sin(2*np.pi*5.4*f*q)*np.exp(-q*9))*np.minimum(1,q*300)
+    def filz(m):q=T(3.2);f=hz(m);y=sum(a*np.sin(2*np.pi*f*h*np.sqrt(1+.0004*h*h)*q)*np.exp(-q*(1.1+.7*h)) for h,a in enumerate((1,.5,.22,.1,.05),1));return F(y,1500)*np.minimum(1,q*140)
+    def sub(m,d):q=T(d);return (np.sin(2*np.pi*hz(m)*q)+.25*np.sin(4*np.pi*hz(m)*q))*np.minimum(1,q/.5)*np.clip((d-q)/1.0,0,1)
+    PR=[(38,[53,57,60,64]),(34,[50,57,62,65]),(41,[52,57,60,67]),(33,[52,55,60,64])] if dk else [(41,[53,57,60,67]),(36,[52,55,60,64]),(38,[53,57,60,65]),(34,[50,57,60,65])]
+    MU=[0,2,1,3,2,4,3,1] if dk else [0,1,2,3,4,3,2,1];last=None
+    ech=lambda x,t,g,p:[put(x,t+e*b*.75,g*v_,p*z_) for e,(v_,z_) in enumerate(((1,1),(.36,-1),(.14,.7)))]
+    for n in range(nb):
+        B=t0+n*bar;l=lvl(max(0,B+.05));ro,ch=PR[n%4]
+        if B>D-1:continue
+        L_=min(bar*1.45,D-B+1.5)
+        for i,m in enumerate(ch):put(warm(m,L_),B-.4,.050,(i-1.5)*.45)
+        put(sub(ro,L_),B-.2,.10)
+        if l>=2 and n%2==0:put(geige(ch[3]+12,bar*2),B,.020,.35);put(geige(ch[1]+12,bar*2),B,.016,-.4)
+        tn=ch+[ch[0]+12]
+        for s in range(8):
+            t=B+s*b/2
+            if t<0 or t>D-1.5 or snap-b*1.2<t<snap-.02:continue
+            l=lvl(t) # Marimba: beim Rechnen nur jede zweite Note, sonst ein leises Muster mit Lücken
+            if (l==1 and s in(0,3,6)) or (l in(0,2,3) and s not in((4,) if n%2 else (2,7))):ech(marimba(tn[MU[(s+2*(n%2))%8]]+12),t,(.075 if s%4==0 else .052)*(.8 if l==1 else 1),.3*(-1)**s)
+            if s==0:put(filz(ch[0]+(0 if dk else 12)),t,.075,-.15)
+            if s==5 and n%2:put(filz(ch[2]+12),t,.055,.2)
+        t=B+b*(2.5 if n%2 else 1.5)
+        if 0<t<D-3 and not snap-b*1.5<t<snap and n%(2 if lvl(t)==1 else 1)==0:ech(spiel(ch[[3,2,1,2,3,1,2,3][n%8]]+(12 if ch[3]>64 else 24)-(0 if ch[3]>64 else 12)+12),t,.028,.55)
+    # Beim Kappen und bei der Auflösung geht der Himmel auf: aufsteigende Töne statt Schlag
+    for z_,m_ in((snap+.05,5),(C["a3"]["end"]-.05,3),(fin,6)):
+        ch=PR[int((z_-t0)/bar)%4][1];lt=[c+o for o in(12,24,36) for c in ch][1:1+m_]
+        for j,m in enumerate(lt):ech(spiel(m),z_+j*b/4,.050,(j%3-1)*.5)
+    put(sub(26,3.2),snap,.30)
 # --- Effekte auf den Schnitt
 fx=[np.zeros(N+SR*6)]
 def fxp(x,t,g):j=max(0,int(t*SR));x=x[:len(fx[0])-j];fx[0][j:j+len(x)]+=x*g
@@ -138,12 +177,12 @@ fxp(woosh(),C["a3"]["start"]-.45,.22);fxp(woosh(),calc-.25,.25)
 def ding(m):q=T(1.4);return sum(a*np.sin(2*np.pi*hz(m)*h*q)*np.exp(-q*z) for a,h,z in((1,1,4),(.5,2.0,6),(.25,3.01,9)))
 pop=lambda:(lambda q:np.sin(2*np.pi*(420*q+900*q*q))*np.exp(-q*38))(T(.12))
 for t in(w("a3","zwei"),w("a3","zwei")+.45,w("j3","zwanzig"),w("j4","zehn")):fxp(pop(),t-.05,.22)
-fxp(ding(81 if S not in "CDE" else 74),res,.10);fxp(ding(88 if S not in "CDE" else 81),fin,.10)
+fxp(ding(81 if S not in "CDEG" else 74),res,.10);fxp(ding(88 if S not in "CDEG" else 81),fin,.10)
 # --- Raum, Ducking, Mischung
 h=np.exp(-T(1.1)*6)*r.normal(size=int(1.1*SR));h/=np.sqrt((h**2).sum());h=F(h,5000)
 M=[]
 for x in(L,Rr):
-    y=x+.13*fftconvolve(x,h)[:len(x)]
+    y=x+(.30 if S=="G" else .13)*fftconvolve(x,h)[:len(x)]
     if S=="B": # Pumpen im Takt
         ph=((np.arange(len(y))/SR-t0)%b)/b;y*=np.where(np.arange(len(y))/SR>snap,.55+.45*np.minimum(1,ph*2.2),1)
     if S=="D": # Sidechain auf die Viertel
@@ -155,7 +194,7 @@ for i,c in C.items():
     x,sr=sf.read(f"{k}/build/v/{i}.wav");x=resample_poly(x,SR,sr);x=F(x,80,"high");x=x+.35*F(x,3200,"high") # Präsenz
     a=np.abs(x)>.02;x*=.13/np.sqrt((x[a]**2).mean());x=np.tanh(x*2.2)/2.2*1.12;j=int(c["start"]*SR);vo[j:j+len(x)]+=x
 vo=vo[:N];e=np.convolve((np.abs(vo[::48])>.012).astype(float),np.ones(220)/220,"same");e=np.interp(np.arange(N),np.arange(len(e))*48,np.clip(e*2.2,0,1));e=F(e,6,o=1)
-g0={"A":.075,"B":.075,"C":.080,"D":.080,"E":.080}[S]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
+g0={"A":.075,"B":.075,"C":.080,"D":.080,"E":.080,"G":.066}[S]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
 f=np.ones(N);f[-int(1.2*SR):]=np.linspace(1,0,int(1.2*SR))
-out=np.array([vo+m*g0*duck+fx[0][:N]*.8*(1-.25*e) for m in M])*f;out*=.93/max(.93,np.abs(out).max());sf.write(f"{k}/build/mix.wav",out.T,SR)
+out=np.array([vo+m*g0*duck+fx[0][:N]*(.42 if S=="G" else .8)*(1-.25*e) for m in M])*f;out*=.93/max(.93,np.abs(out).max());sf.write(f"{k}/build/mix.wav",out.T,SR)
 z=e>.9;rm=lambda x:20*np.log10(np.sqrt((x**2).mean()));print(k,"Stimme",round(rm(vo[z]),1),"dB, Musik darunter",round(rm((M[0]*g0*duck)[z]),1),"dB, Musik frei",round(rm((M[0]*g0)[e<.1]),1),"dB; snap",round(snap,2),"calc",round(calc,2))
