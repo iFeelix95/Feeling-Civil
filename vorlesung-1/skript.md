@@ -6,155 +6,155 @@ Sprechertext mit Bildidee. Lösung der Schlussaufgabe steht ganz unten.
 
 *Bild: Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite und wird gekappt*
 
-Wir ziehen diesen Wasserturm mit einem Seil ein kleines Stück zur Seite. Und dann kappen wir das Seil.
+Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!
 
-Der Turm schwingt. Und zwar in einem ganz bestimmten Takt. Ziehen wir stärker, wird der Ausschlag größer. Der Takt bleibt gleich.
+Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!
 
-Woher kennt der Turm seinen Takt? Am Ende dieser Vorlesung kannst du ihn ausrechnen. Du brauchst dafür nur zwei Zahlen.
+Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!
 
 ## 2. Das Modell
 
 *Bild: Der Turm wird Schritt für Schritt zum Modell: Masse orange, Steifigkeit blau, Dämpfung rot*
 
-Der echte Turm besteht aus Beton, Stahl und Wasser. So genau brauchen wir ihn nicht. Wir suchen das einfachste Modell, das sein Verhalten noch richtig beschreibt.
+Der echte Turm besteht aus Beton, Stahl und Wasser. Müssen wir das alles berechnen? Nein! Wir suchen das einfachste Modell, das sein Verhalten noch richtig beschreibt.
 
-Fast die ganze Masse sitzt oben im Behälter. Also fassen wir sie in einem Punkt zusammen: der Masse m.
+Wo sitzt die Masse? Fast komplett oben im Behälter! Also fassen wir sie in einem einzigen Punkt zusammen: der Masse m.
 
-Der Schaft hält dagegen, wenn sich der Behälter verschiebt. Er wirkt wie eine Feder mit der Steifigkeit k. Sie sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.
+Und was passiert, wenn sich der Behälter verschiebt? Der Schaft hält dagegen, genau wie eine Feder! Ihre Steifigkeit k sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten.
 
-Und weil jede Schwingung irgendwann abklingt, kommt ein Dämpfer mit der Konstante c dazu.
+Jetzt fehlt noch etwas, denn jede Schwingung klingt irgendwann ab. Dafür kommt ein Dämpfer dazu, mit der Konstante c.
 
-Um die Lage der Masse zu beschreiben, genügt jetzt eine einzige Größe: die horizontale Verschiebung u. Das nennen wir einen Freiheitsgrad. Und das ganze Modell heißt Einmassenschwinger.
+Und das Schöne ist: Um die Lage der Masse zu beschreiben, genügt eine einzige Größe, die horizontale Verschiebung u! Das nennen wir einen Freiheitsgrad. Und das ganze Modell heißt Einmassenschwinger.
 
 ## 3. Die Steifigkeit
 
 *Bild: Kragarm mit Kraft an der Spitze, daneben ein Rahmen. Formeln: k = 3EI/h³ und k = 24EI/h³*
 
-Die Steifigkeit kennst du aus der Baustatik. Der Schaft ist ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I.
+Die Steifigkeit kennst du schon, und zwar aus der Baustatik! Der Schaft ist nichts anderes als ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I.
 
-Steifigkeit ist Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei.
+Und Steifigkeit heißt: Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei!
 
-Achte auf das hoch drei. Ein doppelt so hoher Schaft ist nicht halb so steif, sondern achtmal weicher.
+Achte auf das hoch drei, das hat es in sich! Ein doppelt so hoher Schaft ist nicht etwa halb so steif. Er ist achtmal weicher!
 
-Auch die Lagerung zählt. Bei einem Rahmen mit starrem Riegel und zwei eingespannten Stützen ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt gleich, nur die Zahl für k ändert sich.
+Auch die Lagerung zählt. Nehmen wir einen Rahmen mit starrem Riegel und zwei eingespannten Stützen. Hier ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt also gleich, nur die Zahl für k ändert sich!
 
 ## 4. Die Bewegungsgleichung
 
 *Bild: Freigeschnittene Masse mit Kraftpfeilen, rechts wächst die Herleitung Zeile für Zeile (wie im Sample)*
 
-Jetzt suchen wir eine Gleichung, die beschreibt, wie sich die Masse zu jedem Zeitpunkt bewegt.
+Jetzt wird es ernst! Wir suchen eine Gleichung, die uns für jeden Zeitpunkt verrät, wie sich die Masse bewegt.
 
-Dafür schneiden wir die Masse frei. Von außen wirkt die zeitabhängige Last p von t. Dagegen halten die Federkraft und die Dämpfungskraft.
+Der Trick dabei: Wir schneiden die Masse frei. Was zieht und drückt an ihr? Von außen die zeitabhängige Last p von t. Und dagegen halten die Federkraft und die Dämpfungskraft.
 
-Nach rechts zählen wir die Verschiebung positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.
+Nach rechts zählen wir die Verschiebung positiv. Und jetzt kommt das zweite Gesetz von Newton: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung!
 
-Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.
+Und wie groß sind diese Kräfte? Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Und bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.
 
-Einsetzen, umstellen, fertig: Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Das ist die Bewegungsgleichung.
+Einsetzen, umstellen, fertig! Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Da ist sie: die Bewegungsgleichung!
 
-Mathematisch ist das eine lineare Differentialgleichung zweiter Ordnung. Anschaulich ist es ein Kräftegleichgewicht, das in jedem Augenblick gilt.
+Mathematisch ist das eine lineare Differentialgleichung zweiter Ordnung. Und für uns? Ein Kräftegleichgewicht, und zwar in jedem einzelnen Augenblick!
 
 ## 5. Kurz mitdenken
 
 *Bild: Turm schwingt in Zeitlupe, Feder- und Dämpferpfeil laufen mit, 5 Sekunden Denkpause mit Countdown*
 
-Halte kurz an und überlege: Wo im Schwingungszyklus ist die Federkraft null? Und wo die Dämpfungskraft?
+Jetzt bist du dran! Halte kurz an und überlege: Wo im Schwingungszyklus ist die Federkraft null? Und wo ist es die Dämpfungskraft?
 
-Die Federkraft verschwindet in der Ruhelage, denn dort ist u gleich null. Die Dämpfungskraft verschwindet an den Umkehrpunkten. Dort steht der Turm für einen Moment still.
+Und, hattest du es? Die Federkraft verschwindet in der Ruhelage, denn dort ist u gleich null. Die Dämpfungskraft verschwindet an den Umkehrpunkten, denn dort steht der Turm für einen Moment still!
 
 ## 6. Und das Eigengewicht?
 
 *Bild: Masse hängt an einer senkrechten Feder, sinkt um die statische Verschiebung ab und schwingt um diese neue Lage*
 
-Vielleicht fragst du dich, wo das Eigengewicht bleibt. Schauen wir auf eine Masse, die senkrecht an einer Feder hängt.
+Moment mal, wo ist eigentlich das Eigengewicht geblieben? Gute Frage! Schauen wir auf eine Masse, die senkrecht an einer Feder hängt.
 
-Das Gewicht dehnt die Feder um die statische Verschiebung. In dieser Lage heben sich Gewicht und Federkraft genau auf.
+Ihr Gewicht dehnt die Feder um die statische Verschiebung. Und genau in dieser Lage heben sich Gewicht und Federkraft auf.
 
-Zählen wir u ab dieser Gleichgewichtslage, kürzt sich das Gewicht aus der Gleichung heraus. Es verschiebt die Mittellage, aber nicht den Takt.
+Und jetzt pass auf: Zählen wir u ab dieser Gleichgewichtslage, kürzt sich das Gewicht aus der Gleichung heraus! Es verschiebt also die Mittellage, aber nicht den Takt.
 
 ## 7. Die Lösung
 
 *Bild: Gleichung vereinfacht sich zu mü + ku = 0. Cosinus und Sinus werden als Kurven gezeichnet und addiert*
 
-Zurück zu unserem Turm. Das Seil ist gekappt, die Last ist also null. Und die Dämpfung lassen wir heute weg, sie bekommt eine eigene Vorlesung.
+Zurück zu unserem Turm. Das Seil ist gekappt, die Last ist also null. Und die Dämpfung? Die lassen wir heute weg, sie bekommt ihre eigene Vorlesung.
 
-Übrig bleibt: m mal Beschleunigung plus k mal u ist gleich null. Teilen wir durch m, dann sehen wir: Die Beschleunigung ist minus k durch m mal u.
+Was bleibt übrig? m mal Beschleunigung plus k mal u ist gleich null. Teilen wir durch m, dann sehen wir: Die Beschleunigung ist minus k durch m mal u.
 
-Wir suchen also eine Funktion, die beim zweimaligen Ableiten wieder sich selbst ergibt, nur mit einem negativen Faktor. Genau das können Cosinus und Sinus.
+Jetzt kommt ein kleines Rätsel! Welche Funktion ergibt beim zweimaligen Ableiten wieder sich selbst, nur mit einem negativen Faktor? Genau: Cosinus und Sinus!
 
-Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Der Vergleich zeigt: Omega Quadrat muss k durch m sein.
+Probieren wir es aus! Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Und der Vergleich zeigt: Omega Quadrat muss k durch m sein!
 
-Das ist das wichtigste Ergebnis dieser Vorlesung. Die Eigenkreisfrequenz ist die Wurzel aus k durch m.
+Und das ist es, das wichtigste Ergebnis dieser Vorlesung! Die Eigenkreisfrequenz ist die Wurzel aus k durch m.
 
-Steifer heißt schneller. Schwerer heißt langsamer. Und wie stark wir am Anfang ziehen, kommt in der Formel gar nicht vor.
+Was sagt uns das? Steifer heißt schneller. Schwerer heißt langsamer. Und wie stark wir am Anfang ziehen? Das kommt in der Formel gar nicht vor!
 
 ## 8. Anfangsbedingungen
 
 *Bild: Zwei Startarten nebeneinander: loslassen und anstoßen. Danach Zeiger im Kreis, der die Kurve abrollt*
 
-Offen ist noch, wie groß der Ausschlag wird. Das legt der Start fest, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.
+Aber wie groß wird der Ausschlag? Das entscheidet der Start, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.
 
-Loslassen aus der Ruhe ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage ergibt einen reinen Sinus mit der Amplitude v null durch omega.
+Loslassen aus der Ruhe? Das ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage? Das ergibt einen reinen Sinus, mit der Amplitude v null durch omega.
 
-Passiert beides zugleich, addieren sich die zwei Anteile wieder zu einer einzigen Schwingung. Ihre Amplitude folgt aus dem Satz des Pythagoras: die Wurzel aus u null Quadrat plus v null durch omega im Quadrat.
+Und wenn beides zugleich passiert? Dann addieren sich die zwei Anteile wieder zu einer einzigen Schwingung! Ihre Amplitude liefert ein alter Bekannter, der Satz des Pythagoras: die Wurzel aus u null Quadrat plus v null durch omega im Quadrat.
 
 ## 9. Omega, f und T
 
 *Bild: Zeiger dreht sich, daneben die Schwingung des Turms. ω, f und T werden an der Kurve abgemessen*
 
-Drei Größen beschreiben denselben Takt. Die Kreisfrequenz omega misst den Winkel pro Sekunde, in Radiant pro Sekunde.
+Drei Größen, ein Takt! Die Kreisfrequenz omega misst den Winkel pro Sekunde, in Radiant pro Sekunde.
 
 Die Frequenz f zählt die vollen Schwingungen pro Sekunde, in Hertz. Eine volle Schwingung sind zwei Pi. Also ist f gleich omega durch zwei Pi.
 
-Und die Periode T ist die Dauer einer vollen Schwingung. Sie ist eins durch f.
+Und wie lange dauert eine volle Schwingung? Das sagt uns die Periode T, und sie ist einfach eins durch f!
 
 ## 10. Beispiel: unser Wasserturm
 
 *Bild: Datenblatt am Turm: m = 200 t, h = 20 m, E = 30 000 MN/m², I = 1,78 m⁴. Rechnung entsteht Zeile für Zeile*
 
-Rechnen wir unseren Turm durch. Der gefüllte Behälter wiegt zweihundert Tonnen. Der Schaft ist zwanzig Meter hoch und aus Stahlbeton. E und I stehen im Bild.
+So, genug Theorie, jetzt rechnen wir unseren Turm durch! Der gefüllte Behälter wiegt zweihundert Tonnen. Der Schaft ist zwanzig Meter hoch und aus Stahlbeton. E und I stehen im Bild.
 
-Schritt eins, die Steifigkeit. Drei E I durch h hoch drei ergibt rund zwanzigtausend Kilonewton pro Meter.
+Schritt eins: die Steifigkeit. Drei E I durch h hoch drei, das sind rund zwanzigtausend Kilonewton pro Meter!
 
-Schritt zwei, die Eigenkreisfrequenz. Hier passieren die meisten Fehler, deshalb rechnen wir in Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend ist hundert. Die Wurzel daraus: zehn Radiant pro Sekunde.
+Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!
 
-Schritt drei, Frequenz und Periode. Zehn durch zwei Pi sind rund eins Komma sechs Hertz. Eine Schwingung dauert also etwa null Komma sechs Sekunden.
+Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!
 
-Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und bewegt sich mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter.
+Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter.
 
-Pythagoras liefert die Amplitude: zwei Komma fünf Zentimeter.
+Und Pythagoras liefert die Amplitude: zwei Komma fünf Zentimeter!
 
-Und was bringt uns das? Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden.
+Klingt nach wenig? Von wegen! Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!
 
 ## 11. Stimmt das Modell?
 
 *Bild: Behälter leert sich, der Turm schwingt schneller. Danach leuchtet der Schaft auf: auch er hat Masse*
 
-Was passiert, wenn der Behälter leer ist und nur noch achtzig Tonnen wiegt? Schätze zuerst: Wird der Turm schneller oder langsamer?
+Kleine Wette: Was passiert, wenn der Behälter leer ist und nur noch achtzig Tonnen wiegt? Schätze zuerst! Wird der Turm schneller oder langsamer?
 
-Er wird schneller, zweieinhalb statt eins Komma sechs Hertz. Ein und dasselbe Bauwerk kann also verschiedene Eigenfrequenzen haben.
+Er wird schneller! Zweieinhalb statt eins Komma sechs Hertz. Ein und dasselbe Bauwerk kann also verschiedene Eigenfrequenzen haben.
 
-Und wo ist unser Modell ungenau? Wir haben die Masse des Schafts vernachlässigt. Rechnet man sie näherungsweise mit, sinkt die Frequenz hier um rund fünf Prozent. Für eine erste Abschätzung ist das in Ordnung. Aber man muss es wissen.
+Und wo schummelt unser Modell? Wir haben die Masse des Schafts weggelassen! Rechnet man sie näherungsweise mit, sinkt die Frequenz hier um rund fünf Prozent. Für eine erste Abschätzung ist das in Ordnung. Aber man muss es wissen!
 
 ## 12. Typische Fehler
 
 *Bild: Drei Karten mit durchgestrichener und richtiger Variante*
 
-Drei Fehler solltest du vermeiden. Erstens: Kilonewton und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilonewton mit Tonnen.
+Drei Fehler kosten in der Prüfung richtig Punkte! Erstens: Kilonewton und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilonewton mit Tonnen.
 
-Zweitens: omega und f verwechseln. Dazwischen liegt der Faktor zwei Pi, also mehr als sechs.
+Zweitens: omega und f verwechseln. Dazwischen liegt der Faktor zwei Pi. Dein Ergebnis wäre also um mehr als das Sechsfache falsch!
 
-Drittens: glauben, doppelte Steifigkeit bedeute doppelte Frequenz. Wegen der Wurzel brauchst du dafür die vierfache Steifigkeit.
+Drittens: glauben, doppelte Steifigkeit bedeute doppelte Frequenz. Falsch! Wegen der Wurzel brauchst du dafür die vierfache Steifigkeit.
 
 ## 13. Zusammenfassung
 
 *Bild: Der Weg als Landkarte: Tragwerk, Modell, Bewegungsgleichung, Lösung. Aufgabe bleibt am Ende stehen*
 
-Fassen wir zusammen. Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung zeigte uns den Takt: die Wurzel aus k durch m.
+Was haben wir heute geschafft? Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung verrät uns den Takt: die Wurzel aus k durch m!
 
-Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Die Lösung steht in der Beschreibung.
+Und jetzt du! Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Rechne es aus, die Lösung steht in der Beschreibung!
 
-Unser Turm würde nach dieser Rechnung ewig weiterschwingen. In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell, klären wir in Vorlesung zwei.
+Eine Sache stimmt aber noch nicht: Unser Turm würde nach dieser Rechnung ewig weiterschwingen! In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell? Das klären wir in Vorlesung zwei.
 
 ---
 

@@ -4,7 +4,7 @@ S=json.load(open("script.json"));t=2.2;c={};prev=None;wd={}
 for f in glob.glob("build/words[0-9].json"):wd.update(json.load(open(f)))
 if wd:json.dump(wd,open("words.json","w"))
 elif os.path.exists("words.json"):wd=json.load(open("words.json"))
-HOLD={"a1":1.2,"a2":.8,"b5":.8,"c2":.6,"d5":1.2,"d6":1,"e1":5.2,"f3":1.5,"g3":.6,"g5":1.6,"g6":1.2,"h3":2,"i3":1.2,"j1":1,"j2":.9,"j3":1.2,"j4":2.4,"j5":.6,"j6":.8,"j7":2,"k1":3.2,"k2":1.5,"k3":1,"l1":.8,"l2":.8,"l3":1,"m1":.6,"m2":3.5}
+HOLD={"a1":1.1,"a2":.5,"a3":1.0,"b5":.6,"c2":.4,"c3":.3,"d5":1.0,"d6":.7,"e1":5.2,"f3":.9,"g3":.5,"g5":1.6,"g6":.8,"h3":1.4,"i3":.9,"j1":.6,"j2":.7,"j3":.8,"j4":2.6,"j5":.5,"j6":.7,"j7":1.6,"k1":3.2,"k2":1.0,"k3":.7,"l1":.6,"l2":.6,"l3":.8,"m1":.7,"m2":3.2}
 def dur(s):
     f=f"build/v/{s['id']}.wav"
     if os.path.exists(f):
@@ -12,7 +12,7 @@ def dur(s):
     return len(s["t"])/14.5
 sub=[]
 for s in S:
-    if prev: t+=.6 if prev[0]==s["id"][0] else 1.1
+    if prev: t+=.45 if prev[0]==s["id"][0] else .95
     d=dur(s);i=s["id"];T=s["t"].split();L=len(s["t"]);n=0;fr=wd.get(i)
     if not fr:
         fr=[]
