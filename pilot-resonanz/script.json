@@ -1,0 +1,129 @@
+[
+{
+"id": "s1a",
+"t": "Jedes Gebäude auf der Welt hat ein Geheimnis. Auch das, in dem du vielleicht gerade sitzt."
+},
+{
+"id": "s1b",
+"t": "Es hat einen eigenen Rhythmus. Und wenn jemand genau diesen Rhythmus trifft, fängt es an zu tanzen."
+},
+{
+"id": "s1c",
+"t": "Klingt harmlos? Genau so können Häuser einstürzen. Aber zum Glück lässt sich dieser Rhythmus berechnen. Mit einer einzigen, kleinen Formel."
+},
+{
+"id": "sAa",
+"t": "Willkommen im Bauingenieurwesen! Das ist die Kunst, alles zu bauen, worauf wir uns jeden Tag verlassen."
+},
+{
+"id": "sAb",
+"t": "Dazu gehören viele Gebiete. Wasser. Verkehr. Baugrund. Baustoffe. Und der konstruktive Ingenieurbau, also alles, was tragen muss: Häuser, Brücken und Türme."
+},
+{
+"id": "sAc",
+"t": "Dort fragt die Statik: Hält es, wenn alles stillsteht? Und die Dynamik fragt: Was passiert, wenn sich alles bewegt?"
+},
+{
+"id": "sAd",
+"t": "Wind, Erdbeben, Züge, sogar Fußgänger. Das sind Lasten, die sich ständig ändern. Und genau darum geht es in dieser Reihe."
+},
+{
+"id": "sBa",
+"t": "Unsere Reise hat fünf Stationen. Heute starten wir ganz einfach: ein Haus, eine Schwingung, eine Formel."
+},
+{
+"id": "sBb",
+"t": "Danach lernen wir, wie man Schwingungen bremst, und was passiert, wenn Wind und Maschinen daran rütteln. Dann kommen Häuser mit vielen Stockwerken. Und am Ende machen wir ein ganzes Gebäude erdbebensicher."
+},
+{
+"id": "sBc",
+"t": "Dafür brauchst du nur Neugier, und ein bisschen Schulmathematik. Los geht's!",
+"seed": 2
+},
+{
+"id": "s2a",
+"t": "Denk an eine Schaukel. Schubst du sie einfach irgendwann an, passiert nicht viel."
+},
+{
+"id": "s2b",
+"t": "Aber triffst du ihren Takt, reichen winzige Schubser, und sie fliegt immer höher."
+},
+{
+"id": "s3a",
+"t": "Ein Haus ist im Grunde auch so eine Schaukel. Um das zu sehen, machen wir es ganz einfach."
+},
+{
+"id": "s3b",
+"t": "Fast das ganze Gewicht sitzt oben, in der Decke. Das ist unsere Masse."
+},
+{
+"id": "s3c",
+"t": "Die Stützen darunter biegen sich, und ziehen die Decke immer wieder zurück. Genau wie eine Feder. Wie stark sie das tun, nennen wir Steifigkeit."
+},
+{
+"id": "s4a",
+"t": "Jetzt ziehen wir die Decke zur Seite, und lassen los!"
+},
+{
+"id": "s4b",
+"t": "Die Feder zieht sie zurück zur Mitte. Aber die Decke ist schwer und hat Schwung. Also schießt sie über das Ziel hinaus."
+},
+{
+"id": "s4c",
+"t": "Und wieder zurück. Und wieder hin. Feder gegen Trägheit, ein ewiges Tauziehen. Zeichnen wir das auf, entsteht eine wunderschöne Welle."
+},
+{
+"id": "s5a",
+"t": "Wie schnell dieses Tauziehen läuft, hängt nur von zwei Dingen ab."
+},
+{
+"id": "s5b",
+"t": "Mehr Masse macht das Haus träge. Es schwingt langsamer."
+},
+{
+"id": "s5c",
+"t": "Steifere Stützen ziehen kräftiger. Es schwingt schneller."
+},
+{
+"id": "s5d",
+"t": "Und das ist die ganze Formel. Omega ist die Wurzel aus Steifigkeit geteilt durch Masse. Die Eigenfrequenz. Der Herzschlag des Hauses."
+},
+{
+"id": "s5e",
+"t": "Ein Beispiel: Zehn Tonnen Decke, und Stützen mit tausend Kilonewton pro Meter. Das ergibt etwa eins Komma sechs Schwingungen pro Sekunde.",
+"say": "Ein Beispiel: Zehn Tonnen Decke, und Stützen mit tausend Kilo-Njuten pro Meter. Das ergibt etwa eins Komma sechs Schwingungen pro Sekunde.",
+"seed": 5
+},
+{
+"id": "s6a",
+"t": "Und jetzt kommt das Erdbeben. Der Boden rüttelt, einmal pro Sekunde, hin und her."
+},
+{
+"id": "s6b",
+"t": "Das kleine Haus ist zu schnell für diesen Takt. Der Wolkenkratzer ist viel zu langsam. Aber das mittlere Haus trifft ihn genau."
+},
+{
+"id": "s6c",
+"t": "Feder und Trägheit heben sich gegenseitig auf, und jeder Stoß macht die Schwingung noch größer. Das ist Resonanz."
+},
+{
+"id": "s7a",
+"t": "Was hilft dagegen? Dämpfung! Eine Bremse, die der Bewegung Energie entzieht. So wie der Stoßdämpfer im Auto."
+},
+{
+"id": "s7b",
+"t": "Damit ist unser Haus komplett. Trägheit, Dämpfung und Feder halten der Kraft von außen das Gleichgewicht. Das ist eine der wichtigsten Gleichungen der Baudynamik."
+},
+{
+"id": "s7c",
+"t": "Im Wolkenkratzer Taipei hunderteins hängt dafür sogar eine riesige Stahlkugel. Sechshundertsechzig Tonnen, die dem Schwanken entgegenwirken."
+},
+{
+"id": "s8a",
+"t": "Häuser stehen also nie ganz still. Sie schwingen. Und wer ihren Rhythmus kennt, kann sie sicher bauen."
+},
+{
+"id": "s8b",
+"t": "Und jetzt du! Was schwingt schneller, bei gleichem Gewicht obendrauf: Eine kurze, dicke Stütze, oder eine lange, dünne? Schreib es in die Kommentare. Bis zum nächsten Mal!"
+}
+]

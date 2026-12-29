@@ -1,0 +1,123 @@
+1
+00:00:01,000 --> 00:00:06,035
+Jedes Gebäude auf der Welt hat ein Geheimnis. Auch das, in dem du vielleicht gerade sitzt.
+
+2
+00:00:06,585 --> 00:00:12,288
+Es hat einen eigenen Rhythmus. Und wenn jemand genau diesen Rhythmus trifft, fängt es an zu tanzen.
+
+3
+00:00:12,838 --> 00:00:21,083
+Klingt harmlos? Genau so können Häuser einstürzen. Aber zum Glück lässt sich dieser Rhythmus berechnen. Mit einer einzigen, kleinen Formel.
+
+4
+00:00:24,683 --> 00:00:30,386
+Willkommen im Bauingenieurwesen! Das ist die Kunst, alles zu bauen, worauf wir uns jeden Tag verlassen.
+
+5
+00:00:30,936 --> 00:00:41,537
+Dazu gehören viele Gebiete. Wasser. Verkehr. Baugrund. Baustoffe. Und der konstruktive Ingenieurbau, also alles, was tragen muss: Häuser, Brücken und Türme.
+
+6
+00:00:42,087 --> 00:00:48,969
+Dort fragt die Statik: Hält es, wenn alles stillsteht? Und die Dynamik fragt: Was passiert, wenn sich alles bewegt?
+
+7
+00:00:49,519 --> 00:00:57,170
+Wind, Erdbeben, Züge, sogar Fußgänger. Das sind Lasten, die sich ständig ändern. Und genau darum geht es in dieser Reihe.
+
+8
+00:00:58,320 --> 00:01:05,123
+Unsere Reise hat fünf Stationen. Heute starten wir ganz einfach: ein Haus, eine Schwingung, eine Formel.
+
+9
+00:01:05,673 --> 00:01:16,352
+Danach lernen wir, wie man Schwingungen bremst, und was passiert, wenn Wind und Maschinen daran rütteln. Dann kommen Häuser mit vielen Stockwerken. Und am Ende machen wir ein ganzes Gebäude erdbebensicher.
+
+10
+00:01:16,902 --> 00:01:21,680
+Dafür brauchst du nur Neugier, und ein bisschen Schulmathematik. Los geht's!
+
+11
+00:01:22,830 --> 00:01:27,607
+Denk an eine Schaukel. Schubst du sie einfach irgendwann an, passiert nicht viel.
+
+12
+00:01:28,157 --> 00:01:33,778
+Aber triffst du ihren Takt, reichen winzige Schubser, und sie fliegt immer höher.
+
+13
+00:01:34,928 --> 00:01:40,637
+Ein Haus ist im Grunde auch so eine Schaukel. Um das zu sehen, machen wir es ganz einfach.
+
+14
+00:01:41,187 --> 00:01:45,465
+Fast das ganze Gewicht sitzt oben, in der Decke. Das ist unsere Masse.
+
+15
+00:01:46,015 --> 00:01:55,180
+Die Stützen darunter biegen sich, und ziehen die Decke immer wieder zurück. Genau wie eine Feder. Wie stark sie das tun, nennen wir Steifigkeit.
+
+16
+00:01:56,330 --> 00:01:59,507
+Jetzt ziehen wir die Decke zur Seite, und lassen los!
+
+17
+00:02:00,057 --> 00:02:07,123
+Die Feder zieht sie zurück zur Mitte. Aber die Decke ist schwer und hat Schwung. Also schießt sie über das Ziel hinaus.
+
+18
+00:02:07,673 --> 00:02:16,846
+Und wieder zurück. Und wieder hin. Feder gegen Trägheit, ein ewiges Tauziehen. Zeichnen wir das auf, entsteht eine wunderschöne Welle.
+
+19
+00:02:17,996 --> 00:02:21,749
+Wie schnell dieses Tauziehen läuft, hängt nur von zwei Dingen ab.
+
+20
+00:02:22,299 --> 00:02:26,164
+Mehr Masse macht das Haus träge. Es schwingt langsamer.
+
+21
+00:02:26,714 --> 00:02:30,312
+Steifere Stützen ziehen kräftiger. Es schwingt schneller.
+
+22
+00:02:30,862 --> 00:02:38,933
+Und das ist die ganze Formel. Omega ist die Wurzel aus Steifigkeit geteilt durch Masse. Die Eigenfrequenz. Der Herzschlag des Hauses.
+
+23
+00:02:39,483 --> 00:02:47,897
+Ein Beispiel: Zehn Tonnen Decke, und Stützen mit tausend Kilonewton pro Meter. Das ergibt etwa eins Komma sechs Schwingungen pro Sekunde.
+
+24
+00:02:49,047 --> 00:02:54,263
+Und jetzt kommt das Erdbeben. Der Boden rüttelt, einmal pro Sekunde, hin und her.
+
+25
+00:02:54,813 --> 00:03:02,384
+Das kleine Haus ist zu schnell für diesen Takt. Der Wolkenkratzer ist viel zu langsam. Aber das mittlere Haus trifft ihn genau.
+
+26
+00:03:02,934 --> 00:03:09,565
+Feder und Trägheit heben sich gegenseitig auf, und jeder Stoß macht die Schwingung noch größer. Das ist Resonanz.
+
+27
+00:03:10,715 --> 00:03:17,420
+Was hilft dagegen? Dämpfung! Eine Bremse, die der Bewegung Energie entzieht. So wie der Stoßdämpfer im Auto.
+
+28
+00:03:17,970 --> 00:03:27,724
+Damit ist unser Haus komplett. Trägheit, Dämpfung und Feder halten der Kraft von außen das Gleichgewicht. Das ist eine der wichtigsten Gleichungen der Baudynamik.
+
+29
+00:03:28,274 --> 00:03:36,346
+Im Wolkenkratzer Taipei hunderteins hängt dafür sogar eine riesige Stahlkugel. Sechshundertsechzig Tonnen, die dem Schwanken entgegenwirken.
+
+30
+00:03:37,496 --> 00:03:43,639
+Häuser stehen also nie ganz still. Sie schwingen. Und wer ihren Rhythmus kennt, kann sie sicher bauen.
+
+31
+00:03:44,189 --> 00:03:55,451
+Und jetzt du! Was schwingt schneller, bei gleichem Gewicht obendrauf: Eine kurze, dicke Stütze, oder eine lange, dünne? Schreib es in die Kommentare. Bis zum nächsten Mal!
