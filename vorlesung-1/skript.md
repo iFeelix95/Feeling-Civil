@@ -46,7 +46,7 @@ Jetzt suchen wir eine Gleichung, die beschreibt, wie sich die Masse zu jedem Zei
 
 Dafür schneiden wir die Masse frei. Von außen wirkt die zeitabhängige Last p von t. Dagegen halten die Federkraft und die Dämpfungskraft.
 
-Die Verschiebung u zählen wir nach rechts positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.
+Nach rechts zählen wir die Verschiebung positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.
 
 Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.
 

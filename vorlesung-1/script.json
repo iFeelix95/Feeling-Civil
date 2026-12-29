@@ -42,7 +42,8 @@
 {
 "id": "c1",
 "kap": "Die Steifigkeit",
-"t": "Die Steifigkeit kennst du aus der Baustatik. Der Schaft ist ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I."
+"t": "Die Steifigkeit kennst du aus der Baustatik. Der Schaft ist ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I.",
+"say": "Die Steifigkeit kennst du aus der Bau-Statik. Der Schaft ist ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I."
 },
 {
 "id": "c2",
@@ -72,7 +73,7 @@
 {
 "id": "d3",
 "kap": "Die Bewegungsgleichung",
-"t": "Die Verschiebung u zählen wir nach rechts positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung."
+"t": "Nach rechts zählen wir die Verschiebung positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung."
 },
 {
 "id": "d4",
@@ -182,7 +183,9 @@
 {
 "id": "j2",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Schritt eins, die Steifigkeit. Drei E I durch h hoch drei ergibt rund zwanzigtausend Kilonewton pro Meter."
+"t": "Schritt eins, die Steifigkeit. Drei E I durch h hoch drei ergibt rund zwanzigtausend Kilonewton pro Meter.",
+"say": "Schritt eins, die Steifigkeit. Drei E I, durch Ha hoch drei ergibt rund zwanzigtausend Kilo-Njuten pro Meter.",
+"seed": 5
 },
 {
 "id": "j3",
@@ -207,7 +210,9 @@
 {
 "id": "j7",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Und was bringt uns das? Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden."
+"t": "Und was bringt uns das? Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden.",
+"say": "Und was bringt uns das? Mal Steifigkeit sind das fünfhundert Kilo-Njuten an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilo-Njuten-Meter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden.",
+"seed": 5
 },
 {
 "id": "k1",
@@ -227,7 +232,9 @@
 {
 "id": "l1",
 "kap": "Typische Fehler",
-"t": "Drei Fehler solltest du vermeiden. Erstens: Kilonewton und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilonewton mit Tonnen."
+"t": "Drei Fehler solltest du vermeiden. Erstens: Kilonewton und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilonewton mit Tonnen.",
+"say": "Drei Fehler solltest du vermeiden. Erstens: Kilo-Njuten und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilo-Njuten mit Tonnen.",
+"seed": 5
 },
 {
 "id": "l2",
@@ -247,7 +254,9 @@
 {
 "id": "m2",
 "kap": "Zusammenfassung",
-"t": "Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Die Lösung steht in der Beschreibung."
+"t": "Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Die Lösung steht in der Beschreibung.",
+"say": "Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilo-Newton pro Meter. Wie lange dauert eine Schwingung? Die Lösung steht in der Beschreibung.",
+"seed": 3
 },
 {
 "id": "m3",

@@ -18,7 +18,7 @@ K=[("Einstieg","Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite 
 ("Die Bewegungsgleichung","Freigeschnittene Masse mit Kraftpfeilen, rechts wächst die Herleitung Zeile für Zeile (wie im Sample)",[
 "Jetzt suchen wir eine Gleichung, die beschreibt, wie sich die Masse zu jedem Zeitpunkt bewegt.",
 "Dafür schneiden wir die Masse frei. Von außen wirkt die zeitabhängige Last p von t. Dagegen halten die Federkraft und die Dämpfungskraft.",
-"Die Verschiebung u zählen wir nach rechts positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.",
+"Nach rechts zählen wir die Verschiebung positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung.",
 "Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.",
 "Einsetzen, umstellen, fertig: Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Das ist die Bewegungsgleichung.",
 "Mathematisch ist das eine lineare Differentialgleichung zweiter Ordnung. Anschaulich ist es ein Kräftegleichgewicht, das in jedem Augenblick gilt."]),
@@ -70,5 +70,16 @@ for i,(k,b,ts) in enumerate(K):
     for j,t in enumerate(ts):
         S.append({"id":f"{chr(97+i)}{j+1}","kap":k,"t":t});M+=[t,""]
 M+=["---","","**Lösung der Schlussaufgabe:** ω = √(16 000 / 40) = 20 rad/s, f = 3,18 Hz, T = 0,31 s",""]
+# Aussprachehilfen für die Sprachsynthese
+SAY={"c1":[("Baustatik","Bau-Statik")]}
+for i in("j2","j7","l1","m2"):SAY[i]=[("Kilonewtonmeter","Kilo-Njuten-Meter"),("Kilonewton","Kilo-Njuten")]
+SAY["m2"]=[("Kilonewton","Kilo-Newton")]
+SAY["j2"]+=[("E I durch h hoch drei","E I, durch Ha hoch drei")]
+SEED={"j2":5,"j7":5,"l1":5,"m2":3}
+for x in S:
+    if x["id"] in SAY:
+        x["say"]=x["t"]
+        for p,q in SAY[x["id"]]:x["say"]=x["say"].replace(p,q)
+    if x["id"] in SEED:x["seed"]=SEED[x["id"]]
 json.dump(S,open("script.json","w"),ensure_ascii=False,indent=0);open("skript.md","w").write("\n".join(M))
 n=sum(len(s["t"]) for s in S);print(len(S),"Abschnitte",n,"Zeichen, ca.",round((n/15.3+len(S)*.7+10)/60,1),"min")
