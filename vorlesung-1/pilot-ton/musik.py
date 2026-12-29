@@ -1,11 +1,11 @@
 """python musik.py A tempo -> A/build/mix.wav. Musik und Effekte sind komplett synthetisiert und auf den Schnitt gelegt."""
 import json,re,sys,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly,fftconvolve
-SR=48000;k=sys.argv[1];TL=json.loads(re.search(r"=(.*);",open(f"{k}/timeline.js").read(),re.S)[1]);C=TL["cues"];D=TL["duration"];N=int(D*SR);r=np.random.default_rng(3)
+SR=48000;k=sys.argv[1];S=k[0];TL=json.loads(re.search(r"=(.*);",open(f"{k}/timeline.js").read(),re.S)[1]);C=TL["cues"];D=TL["duration"];N=int(D*SR);r=np.random.default_rng(3)
 def w(i,s):
     c=C[i];return next(c["start"]+f*(c["end"]-c["start"]) for a,f in c["w"] if a.lower().startswith(s))
-snap=w("a1","kappen")+.25;calc=C["j1"]["start"]-.55;res=w("j3","zehn");fin=w("j4","schwingung" if k!="A" else "schwingung")
-BPM={"A":104,"B":124,"C":112}[k];b=60/BPM;bar=4*b;t0=snap%bar-bar
+snap=w("a1","kappen")+.25;calc=C["j1"]["start"]-.55;res=w("j3","zehn");fin=w("j4","schwingung")
+BPM={"A":104,"B":124,"C":112,"D":108}[S];b=60/BPM;bar=4*b;t0=snap%bar-bar
 hz=lambda m:440*2**((m-69)/12);T=lambda d:np.arange(int(d*SR))/SR
 F=lambda x,f,ty="low",o=2:sosfilt(butter(o,f,ty,fs=SR,output="sos"),x)
 L=np.zeros(N+SR*6);Rr=np.zeros(N+SR*6)
@@ -36,14 +36,14 @@ for n in range(nb):
         if t<0 or t>D-.4:continue
         # kurze Pause direkt vor dem Kappen: Spannung
         if snap-b*1.0<t<snap-.02:continue
-        if k=="A":
+        if S=="A":
             ch=[[57,60,64,67],[62,66,69,72],[55,59,62,66],[60,64,67,71]][n%4];ro=[33,38,31,36][n%4]
             if s in(0,3,6,10,14) and (l!=1 or s in(0,6)):[put(ep(m),t+.004*i,.13 if s==0 else .1,(i-1.5)*.25) for i,m in enumerate(ch)]
             if s in(0,3,7,8,11,14) and l>0:put(bass(ro+(12 if s in(7,14) else 0),b*.6),t,.30)
             if s in(0,10) and l>0 or (s==8 and l>=2):put(kick,t,.75)
             if s in(4,12):put(snp,t,.55,.1);l>=2 and put(clap,t,.22)
             if l>0 or s%4==2:put(hat(70),t+(b*.03 if s%2 else 0),.055 if s%2 else .10,.35)
-        if k=="B":
+        if S=="B":
             ch=[[57,60,64,69],[53,57,60,65],[60,64,67,72],[55,59,62,67]][n%4];ro=[33,29,36,31][n%4]
             if s%4==0 and l>0:put(kick,t,.85)
             if s in(4,12) and l>=1:put(clap,t,.42)
@@ -52,7 +52,7 @@ for n in range(nb):
             if s%4!=0 and l>0:put(bass(ro+(12 if s%4==3 else 0),b/4),t,.34)
             if s%4==2 and l>=2:[put(sup(m,b*.5),t,.032,(i-1.5)*.4) for i,m in enumerate(ch)]
             if l!=1 or s%2==0:put(plk(ch[[0,2,1,3,2,0,3,1][s%8]]+12),t,.09 if l>=2 else .07,.5*(-1)**s)
-        if k=="C":
+        if S=="C":
             ro=[38,34,41,36][n%4];th=[[62,65,69],[62,65,70],[60,65,69],[60,64,67]][n%4]
             put(spc(ro+12+(0 if s%4 else 0)),t,.17 if s%4==0 else .10,-.2)
             if l>=2 and s%2==0:put(spc(th[(s//2)%3]+0),t,.11,.35)
@@ -61,6 +61,39 @@ for n in range(nb):
             if s%4==0:put(tick,t,.16 if (s//4)%2==0 else .10,.4)
             if s in(4,12) and l>=2:put(clap,t,.22)
             if s==0:put(bass(ro-12+12,bar*.9),t,.30 if l else .2)
+# --- D: Cyberpunk (e-Moll, Darksynth)
+def rbass(m,d,cut):
+    q=T(d);x=saw(hz(m),q,30)+.8*saw(hz(m)*1.006,q+.3,30)+.9*np.sin(2*np.pi*hz(m)*q);lo=F(x,cut*.45);hi=F(x,cut,o=2);e=np.exp(-q*16)
+    return np.tanh((lo*(1-e)+hi*e)*1.3)*np.minimum(1,q*400)*np.clip((d-q)*60,0,1)
+def arp(m,d=.22):q=T(d);x=np.sign(np.sin(2*np.pi*hz(m)*q))*.5+saw(hz(m)*1.004,q,20)*.4;return F(F(x,3600),250,"high")*np.exp(-q*11)*np.minimum(1,q*600)
+def flaeche(m,d,a=1400):
+    q=T(d);x=sum(saw(hz(m)*y,q+p,24) for y,p in((.992,.1),(.997,.27),(1.003,.43),(1.008,.61)));u=.5-.5*np.cos(2*np.pi*q/d);return (F(x,500)*(1-u)+F(x,a)*u)*np.minimum(1,q*2.5)*np.clip((d-q)*3,0,1)
+def blade(m,d): # Bläser-Synthie mit Vibrato und leichtem Anschleifen
+    q=T(d);f=hz(m)*(1-.03*np.exp(-q*9))*(1+.004*np.sin(2*np.pi*5.1*q)*np.minimum(1,q));ph=2*np.pi*np.cumsum(f)/SR;x=sum(np.sin(ph*i*c)/i for i in range(1,18) for c in(.998,1.003));u=np.minimum(1,q*3.5)*np.exp(-q*.5);return (F(x,700)*(1-u)+F(x,2800)*u)*np.minimum(1,q*9)*np.clip((d-q)*3,0,1)
+q=T(.6);gs=F(r.normal(size=len(q)),[350,7000],"band");gs/=abs(gs).max();gate=np.where(q<.24,.45+.55*np.exp(-q*22),.45*np.exp(-(q-.24)*45));gsn=gs*gate+.7*np.sin(2*np.pi*(185*q+4*(1-np.exp(-q*30))))*np.exp(-q*16)
+q=T(.4);ki=np.tanh(1.8*np.sin(2*np.pi*(46*q+11*(1-np.exp(-q*40))))*np.exp(-q*8))
+if S=="D":
+    CH=[(28,[52,55,59,64]),(24,[48,55,60,64]),(26,[50,57,62,66]),(23,[47,54,59,62])]
+    for n in range(nb):
+        B=t0+n*bar;ro,ch=CH[n%4]
+        if B<D-.5:
+            l=lvl(max(0,B+.05));[put(flaeche(m,min(bar*1.06,D-B) if B+bar<=D+1 else D-B,1500 if l!=1 else 800),B,.020 if l!=1 else .015,(i-1.5)*.5) for i,m in enumerate(ch) if B>-bar+.1]
+        for s in range(16):
+            t=B+s*b/4;l=lvl(t)
+            if t<0 or t>D-.35 or snap-b<t<snap-.02:continue
+            wob=.5+.5*np.sin(2*np.pi*(t-t0)/(bar*4))
+            if s%4!=0 or l==0:put(rbass(ro+12+(12 if s in(3,11) and l>=2 else 0),b/4*.92,{0:300+900*max(0,t/snap)**2,1:420,2:1000+900*wob,3:1500+900*wob}[l]),t,.17 if l!=1 else .15)
+            if l>0 and s in((0,8,10) if l>=2 else (0,8)):put(ki,t,.62 if l>=2 else .45)
+            if s in(4,12) and l>0:put(gsn,t,.40 if l>=2 else .13)
+            if l>=2 or (l==1 and s%2==0):put(hat(85 if s%4!=2 else 26),t,.09 if s%4==2 else .04,.3)
+            if l!=1 or s%2==0:
+                m=(ch+[c+12 for c in ch])[[0,2,3,5,7,5,3,2,1,3,4,6,7,6,4,3][s]]+12
+                for e,(g,pp) in enumerate(((.06,-.4),(.026,.6),(.012,-.7))):put(arp(m),t+e*b*.75,g*(.6 if l in(0,1) else 1),pp)
+    # Melodie nur dort, wo niemand spricht oder der Moment groß ist
+    for t,ms in((C["a3"]["end"]-.15,((71,1.0),(74,.7))),(C["j4"]["end"]-.05,((71,.75),(76,2.6)))):
+        for m,d in ms:put(blade(m,min(d*1.25,max(.3,D-t))),t,.055);put(blade(m-12,min(d*1.25,max(.3,D-t))),t,.035);t+=d
+    # Tiefer Abwärts-Drop beim Kappen
+    q=T(1.5);put(np.tanh(2*np.sin(2*np.pi*np.cumsum(38+150*np.exp(-q*5))/SR))*np.exp(-q*2.4),snap,.38)
 # --- Effekte auf den Schnitt
 fx=[np.zeros(N+SR*6)]
 def fxp(x,t,g):j=max(0,int(t*SR));x=x[:len(fx[0])-j];fx[0][j:j+len(x)]+=x*g
@@ -73,14 +106,16 @@ fxp(woosh(),C["a3"]["start"]-.45,.22);fxp(woosh(),calc-.25,.25)
 def ding(m):q=T(1.4);return sum(a*np.sin(2*np.pi*hz(m)*h*q)*np.exp(-q*z) for a,h,z in((1,1,4),(.5,2.0,6),(.25,3.01,9)))
 pop=lambda:(lambda q:np.sin(2*np.pi*(420*q+900*q*q))*np.exp(-q*38))(T(.12))
 for t in(w("a3","zwei"),w("a3","zwei")+.45,w("j3","zwanzig"),w("j4","zehn")):fxp(pop(),t-.05,.22)
-fxp(ding(81 if k!="C" else 74),res,.10);fxp(ding(88 if k!="C" else 81),fin,.10)
+fxp(ding(81 if S not in "CD" else 74),res,.10);fxp(ding(88 if S not in "CD" else 81),fin,.10)
 # --- Raum, Ducking, Mischung
 h=np.exp(-T(1.1)*6)*r.normal(size=int(1.1*SR));h/=np.sqrt((h**2).sum());h=F(h,5000)
 M=[]
 for x in(L,Rr):
     y=x+.13*fftconvolve(x,h)[:len(x)]
-    if k=="B": # Pumpen im Takt
+    if S=="B": # Pumpen im Takt
         ph=((np.arange(len(y))/SR-t0)%b)/b;y*=np.where(np.arange(len(y))/SR>snap,.55+.45*np.minimum(1,ph*2.2),1)
+    if S=="D": # Sidechain auf die Viertel
+        ta=np.arange(len(y))/SR;ph=((ta-t0)%b)/b;y*=np.where(ta>snap,.6+.4*np.minimum(1,ph*2.6),1)
     M.append(y[:N])
 vo=np.zeros(N+SR)
 for i,c in C.items():
@@ -88,7 +123,7 @@ for i,c in C.items():
     x,sr=sf.read(f"{k}/build/v/{i}.wav");x=resample_poly(x,SR,sr);x=F(x,80,"high");x=x+.35*F(x,3200,"high") # Präsenz
     a=np.abs(x)>.02;x*=.13/np.sqrt((x[a]**2).mean());x=np.tanh(x*2.2)/2.2*1.12;j=int(c["start"]*SR);vo[j:j+len(x)]+=x
 vo=vo[:N];e=np.convolve((np.abs(vo[::48])>.012).astype(float),np.ones(220)/220,"same");e=np.interp(np.arange(N),np.arange(len(e))*48,np.clip(e*2.2,0,1));e=F(e,6,o=1)
-g0={"A":.075,"B":.075,"C":.080}[k]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
+g0={"A":.075,"B":.075,"C":.080,"D":.080}[S]/np.sqrt((np.array(M)**2).mean());duck=1-.52*e
 f=np.ones(N);f[-int(1.2*SR):]=np.linspace(1,0,int(1.2*SR))
 out=np.array([vo+m*g0*duck+fx[0][:N]*.8*(1-.25*e) for m in M])*f;out*=.93/max(.93,np.abs(out).max());sf.write(f"{k}/build/mix.wav",out.T,SR)
 z=e>.9;rm=lambda x:20*np.log10(np.sqrt((x**2).mean()));print(k,"Stimme",round(rm(vo[z]),1),"dB, Musik darunter",round(rm((M[0]*g0*duck)[z]),1),"dB, Musik frei",round(rm((M[0]*g0)[e<.1]),1),"dB; snap",round(snap,2),"calc",round(calc,2))

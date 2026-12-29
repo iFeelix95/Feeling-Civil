@@ -15,7 +15,7 @@ if sys.argv[1]=="ref":
 else:
     m=load("Base")
     for k,v in V.items():
-        p=m.create_voice_clone_prompt(ref_audio=f"ref/{k}{v['wahl']}.wav",ref_text=v["ref"]);os.makedirs(k+"/voice",exist_ok=True)
+        p=m.create_voice_clone_prompt(ref_audio=f"ref/{v.get('stimme_von',k)}{v['wahl']}.wav",ref_text=v["ref"]);os.makedirs(k+"/voice",exist_ok=True)
         for i,t in v["text"].items():
             f=f"{k}/voice/{i}.wav"
             if os.path.exists(f):continue
