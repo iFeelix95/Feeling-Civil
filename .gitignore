@@ -2,3 +2,5 @@ pilot-*/build/
 *.mp4
 vorlesung-*/build/
 dynamik-*/build/
+vorlesung-*/pilot-ton/*/build/
+__pycache__/
