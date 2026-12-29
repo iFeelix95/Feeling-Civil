@@ -92,7 +92,7 @@ Was sagt uns das? Steifer heißt schneller. Schwerer heißt langsamer. Und wie s
 
 *Bild: Zwei Startarten nebeneinander: loslassen und anstoßen. Danach Zeiger im Kreis, der die Kurve abrollt*
 
-Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.
+Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: die Anfangsverschiebung u null und die Anfangsgeschwindigkeit v null.
 
 Loslassen aus der Ruhe? Das ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage? Das ergibt einen reinen Sinus, mit der Amplitude v null durch omega.
 

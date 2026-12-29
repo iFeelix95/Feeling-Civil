@@ -37,7 +37,7 @@ K=[("Einstieg","Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite 
 "Und das ist es, das wichtigste Ergebnis dieser Vorlesung! Die Eigenkreisfrequenz ist die Wurzel aus k durch m.",
 "Was sagt uns das? Steifer heißt schneller. Schwerer heißt langsamer. Und wie stark wir am Anfang ziehen? Das kommt in der Formel gar nicht vor!"]),
 ("Anfangsbedingungen","Zwei Startarten nebeneinander: loslassen und anstoßen. Danach Zeiger im Kreis, der die Kurve abrollt",[
-"Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null.",
+"Aber wie groß wird der Ausschlag? Das hängt davon ab, wie die Schwingung beginnt. Wir brauchen dafür zwei Angaben: die Anfangsverschiebung u null und die Anfangsgeschwindigkeit v null.",
 "Loslassen aus der Ruhe? Das ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage? Das ergibt einen reinen Sinus, mit der Amplitude v null durch omega.",
 "Und wenn beides zugleich passiert? Dann addieren sich die zwei Anteile wieder zu einer einzigen Schwingung! Ihre Amplitude liefert ein alter Bekannter, der Satz des Pythagoras: die Wurzel aus u null Quadrat plus v null durch omega im Quadrat."]),
 ("Omega, f und T","Zeiger dreht sich, daneben die Schwingung des Turms. ω, f und T werden an der Kurve abgemessen",[
