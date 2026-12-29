@@ -1,0 +1,67 @@
+1
+00:00:01,000 --> 00:00:12,847
+Am 7. November 1940 stürzt in den USA die Tacoma-Narrows-Brücke ein. Der Wind war an diesem Tag stark, aber weit unter dem, wofür sie statisch bemessen war.
+
+2
+00:00:13,447 --> 00:00:22,461
+Das Problem war nicht die Größe der Last. Es war die Bewegung. Der Wind und die schwingende Brücke haben sich gegenseitig immer weiter aufgeschaukelt.
+
+3
+00:00:24,561 --> 00:00:32,546
+Genau solche Vorgänge untersucht die Baudynamik. In diesem Video ordnen wir sie ein und schauen uns an, wie die Vorlesungsreihe aufgebaut ist.
+
+4
+00:00:33,546 --> 00:00:47,217
+Wo stehen wir im Bauingenieurwesen? Schauen wir uns um. Wasserbau. Verkehrswesen. Geotechnik. Baubetrieb. Und der konstruktive Ingenieurbau. Er sorgt dafür, dass Brücken, Türme und Hochhäuser sicher stehen.
+
+5
+00:00:47,817 --> 00:00:55,899
+Um das nachzuweisen, brauchen wir die Tragwerksanalyse. Und die hat zwei große Teile: die Statik und die Dynamik.
+
+6
+00:00:56,499 --> 00:01:06,130
+Die Dynamik baut auf drei Grundlagen auf: auf der Technischen Mechanik, auf der Baustatik und auf der Mathematik, vor allem Differentialgleichungen und Matrizen.
+
+7
+00:01:07,130 --> 00:01:19,415
+Was ist der Unterschied? Schau dir diesen Wasserturm an. An einem ruhigen Tag ist die Last konstant. Dann genügt die Statik: Steifigkeit mal Verschiebung ist gleich Last. Eine Gleichung, eine Zahl.
+
+8
+00:01:20,015 --> 00:01:30,837
+Zieht ein Sturm auf, ändert sich die Last in jedem Moment. Jetzt kommen Trägheit und Dämpfung dazu. Und die Lösung ist keine Zahl mehr, sondern ein Verlauf über die Zeit.
+
+9
+00:01:31,437 --> 00:01:39,677
+Aber wann müssen wir wirklich dynamisch rechnen? Entscheidend ist, wie schnell sich die Last im Vergleich zur Eigenschwingung des Turms ändert.
+
+10
+00:01:40,277 --> 00:01:47,488
+Ändert sie sich langsam, genügt die Statik. Liegt sie nahe an der Eigenfrequenz, wird die Antwort um ein Vielfaches größer.
+
+11
+00:01:48,488 --> 00:01:52,426
+Damit zum Aufbau der Reihe: zehn Vorlesungen in vier Blöcken.
+
+12
+00:01:53,026 --> 00:02:08,322
+Block eins ist der Einmassenschwinger. Unser Wasserturm ist das perfekte Beispiel: oben die schwere Masse, darunter die schlanke Stütze. An ihm lernen wir Eigenfrequenz, Dämpfung und Resonanz kennen, und berechnen die Antwort auf beliebige Lasten.
+
+13
+00:02:08,922 --> 00:02:21,896
+In Block zwei wird daraus ein Hochhaus. Jedes Stockwerk ist eine eigene Masse, und aus einer Gleichung wird ein System aus Matrizen. Das Überraschende: Jede noch so wilde Schwingung lässt sich in einfache Eigenformen zerlegen.
+
+14
+00:02:25,096 --> 00:02:35,147
+In Block drei geht es auf die Brücke. Hier ist die Masse überall verteilt. Wir lassen Balken schwingen, und nähern reale Tragwerke mit finiten Elementen an.
+
+15
+00:02:37,147 --> 00:02:50,645
+Und in Block vier kommt alles zusammen. Wir ermitteln Erdbebenlasten mit dem Antwortspektrum. Und wir klären, warum die Millennium Bridge in London schon am Eröffnungstag unter ihren Fußgängern schwankte, und wie Dämpfer sie beruhigt haben.
+
+16
+00:02:52,845 --> 00:03:05,639
+Der Weg ist dabei immer derselbe. Vom Tragwerk zum Modell. Vom Modell zur Bewegungsgleichung. Von der Gleichung zur Lösung. Und von der Lösung zurück zur Frage: Ist das Tragwerk sicher und gebrauchstauglich?
+
+17
+00:03:06,239 --> 00:03:15,084
+Jeder Block baut auf dem vorherigen auf. Der Einmassenschwinger ist das Fundament für alles Weitere. Und genau damit beginnen wir in Vorlesung eins.

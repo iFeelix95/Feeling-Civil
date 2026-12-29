@@ -1,0 +1,72 @@
+[
+{
+"id": "a1",
+"t": "Am 7. November 1940 stürzt in den USA die Tacoma-Narrows-Brücke ein. Der Wind war an diesem Tag stark, aber weit unter dem, wofür sie statisch bemessen war.",
+"say": "Am siebten November neunzehnhundertvierzig stürzt in den USA die Tacoma Narrows Brücke ein. Der Wind war an diesem Tag stark, aber weit unter dem, wofür sie statisch bemessen war."
+},
+{
+"id": "a2",
+"t": "Das Problem war nicht die Größe der Last. Es war die Bewegung. Der Wind und die schwingende Brücke haben sich gegenseitig immer weiter aufgeschaukelt."
+},
+{
+"id": "a3",
+"t": "Genau solche Vorgänge untersucht die Baudynamik. In diesem Video ordnen wir sie ein und schauen uns an, wie die Vorlesungsreihe aufgebaut ist."
+},
+{
+"id": "b1",
+"t": "Wo stehen wir im Bauingenieurwesen? Schauen wir uns um. Wasserbau. Verkehrswesen. Geotechnik. Baubetrieb. Und der konstruktive Ingenieurbau. Er sorgt dafür, dass Brücken, Türme und Hochhäuser sicher stehen."
+},
+{
+"id": "b2",
+"t": "Um das nachzuweisen, brauchen wir die Tragwerksanalyse. Und die hat zwei große Teile: die Statik und die Dynamik."
+},
+{
+"id": "b3",
+"t": "Die Dynamik baut auf drei Grundlagen auf: auf der Technischen Mechanik, auf der Baustatik und auf der Mathematik, vor allem Differentialgleichungen und Matrizen.",
+"say": "Die Dynamik baut auf drei Grundlagen auf: auf der Technischen Mechanik, auf der Bau-Statik und auf der Mathematik, vor allem Differentialgleichungen und Matrizen."
+},
+{
+"id": "c1",
+"t": "Was ist der Unterschied? Schau dir diesen Wasserturm an. An einem ruhigen Tag ist die Last konstant. Dann genügt die Statik: Steifigkeit mal Verschiebung ist gleich Last. Eine Gleichung, eine Zahl."
+},
+{
+"id": "c2",
+"t": "Zieht ein Sturm auf, ändert sich die Last in jedem Moment. Jetzt kommen Trägheit und Dämpfung dazu. Und die Lösung ist keine Zahl mehr, sondern ein Verlauf über die Zeit."
+},
+{
+"id": "c3",
+"t": "Aber wann müssen wir wirklich dynamisch rechnen? Entscheidend ist, wie schnell sich die Last im Vergleich zur Eigenschwingung des Turms ändert."
+},
+{
+"id": "c4",
+"t": "Ändert sie sich langsam, genügt die Statik. Liegt sie nahe an der Eigenfrequenz, wird die Antwort um ein Vielfaches größer."
+},
+{
+"id": "d0",
+"t": "Damit zum Aufbau der Reihe: zehn Vorlesungen in vier Blöcken."
+},
+{
+"id": "d1",
+"t": "Block eins ist der Einmassenschwinger. Unser Wasserturm ist das perfekte Beispiel: oben die schwere Masse, darunter die schlanke Stütze. An ihm lernen wir Eigenfrequenz, Dämpfung und Resonanz kennen, und berechnen die Antwort auf beliebige Lasten."
+},
+{
+"id": "d2",
+"t": "In Block zwei wird daraus ein Hochhaus. Jedes Stockwerk ist eine eigene Masse, und aus einer Gleichung wird ein System aus Matrizen. Das Überraschende: Jede noch so wilde Schwingung lässt sich in einfache Eigenformen zerlegen."
+},
+{
+"id": "d3",
+"t": "In Block drei geht es auf die Brücke. Hier ist die Masse überall verteilt. Wir lassen Balken schwingen, und nähern reale Tragwerke mit finiten Elementen an."
+},
+{
+"id": "d4",
+"t": "Und in Block vier kommt alles zusammen. Wir ermitteln Erdbebenlasten mit dem Antwortspektrum. Und wir klären, warum die Millennium Bridge in London schon am Eröffnungstag unter ihren Fußgängern schwankte, und wie Dämpfer sie beruhigt haben."
+},
+{
+"id": "e1",
+"t": "Der Weg ist dabei immer derselbe. Vom Tragwerk zum Modell. Vom Modell zur Bewegungsgleichung. Von der Gleichung zur Lösung. Und von der Lösung zurück zur Frage: Ist das Tragwerk sicher und gebrauchstauglich?"
+},
+{
+"id": "e2",
+"t": "Jeder Block baut auf dem vorherigen auf. Der Einmassenschwinger ist das Fundament für alles Weitere. Und genau damit beginnen wir in Vorlesung eins."
+}
+]
