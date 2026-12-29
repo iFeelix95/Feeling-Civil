@@ -1,0 +1,257 @@
+[
+{
+"id": "a1",
+"kap": "Einstieg",
+"t": "Wir ziehen diesen Wasserturm mit einem Seil ein kleines Stück zur Seite. Und dann kappen wir das Seil."
+},
+{
+"id": "a2",
+"kap": "Einstieg",
+"t": "Der Turm schwingt. Und zwar in einem ganz bestimmten Takt. Ziehen wir stärker, wird der Ausschlag größer. Der Takt bleibt gleich."
+},
+{
+"id": "a3",
+"kap": "Einstieg",
+"t": "Woher kennt der Turm seinen Takt? Am Ende dieser Vorlesung kannst du ihn ausrechnen. Du brauchst dafür nur zwei Zahlen."
+},
+{
+"id": "b1",
+"kap": "Das Modell",
+"t": "Der echte Turm besteht aus Beton, Stahl und Wasser. So genau brauchen wir ihn nicht. Wir suchen das einfachste Modell, das sein Verhalten noch richtig beschreibt."
+},
+{
+"id": "b2",
+"kap": "Das Modell",
+"t": "Fast die ganze Masse sitzt oben im Behälter. Also fassen wir sie in einem Punkt zusammen: der Masse m."
+},
+{
+"id": "b3",
+"kap": "Das Modell",
+"t": "Der Schaft hält dagegen, wenn sich der Behälter verschiebt. Er wirkt wie eine Feder mit der Steifigkeit k. Sie sagt uns, wie viel Kraft wir für einen Meter Verschiebung bräuchten."
+},
+{
+"id": "b4",
+"kap": "Das Modell",
+"t": "Und weil jede Schwingung irgendwann abklingt, kommt ein Dämpfer mit der Konstante c dazu."
+},
+{
+"id": "b5",
+"kap": "Das Modell",
+"t": "Um die Lage der Masse zu beschreiben, genügt jetzt eine einzige Größe: die horizontale Verschiebung u. Das nennen wir einen Freiheitsgrad. Und das ganze Modell heißt Einmassenschwinger."
+},
+{
+"id": "c1",
+"kap": "Die Steifigkeit",
+"t": "Die Steifigkeit kennst du aus der Baustatik. Der Schaft ist ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I."
+},
+{
+"id": "c2",
+"kap": "Die Steifigkeit",
+"t": "Steifigkeit ist Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei."
+},
+{
+"id": "c3",
+"kap": "Die Steifigkeit",
+"t": "Achte auf das hoch drei. Ein doppelt so hoher Schaft ist nicht halb so steif, sondern achtmal weicher."
+},
+{
+"id": "c4",
+"kap": "Die Steifigkeit",
+"t": "Auch die Lagerung zählt. Bei einem Rahmen mit starrem Riegel und zwei eingespannten Stützen ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt gleich, nur die Zahl für k ändert sich."
+},
+{
+"id": "d1",
+"kap": "Die Bewegungsgleichung",
+"t": "Jetzt suchen wir eine Gleichung, die beschreibt, wie sich die Masse zu jedem Zeitpunkt bewegt."
+},
+{
+"id": "d2",
+"kap": "Die Bewegungsgleichung",
+"t": "Dafür schneiden wir die Masse frei. Von außen wirkt die zeitabhängige Last p von t. Dagegen halten die Federkraft und die Dämpfungskraft."
+},
+{
+"id": "d3",
+"kap": "Die Bewegungsgleichung",
+"t": "Die Verschiebung u zählen wir nach rechts positiv. Dann liefert das zweite Newtonsche Gesetz: Last minus Federkraft minus Dämpfungskraft ist gleich Masse mal Beschleunigung."
+},
+{
+"id": "d4",
+"kap": "Die Bewegungsgleichung",
+"t": "Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit."
+},
+{
+"id": "d5",
+"kap": "Die Bewegungsgleichung",
+"t": "Einsetzen, umstellen, fertig: Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Das ist die Bewegungsgleichung."
+},
+{
+"id": "d6",
+"kap": "Die Bewegungsgleichung",
+"t": "Mathematisch ist das eine lineare Differentialgleichung zweiter Ordnung. Anschaulich ist es ein Kräftegleichgewicht, das in jedem Augenblick gilt."
+},
+{
+"id": "e1",
+"kap": "Kurz mitdenken",
+"t": "Halte kurz an und überlege: Wo im Schwingungszyklus ist die Federkraft null? Und wo die Dämpfungskraft?"
+},
+{
+"id": "e2",
+"kap": "Kurz mitdenken",
+"t": "Die Federkraft verschwindet in der Ruhelage, denn dort ist u gleich null. Die Dämpfungskraft verschwindet an den Umkehrpunkten. Dort steht der Turm für einen Moment still."
+},
+{
+"id": "f1",
+"kap": "Und das Eigengewicht?",
+"t": "Vielleicht fragst du dich, wo das Eigengewicht bleibt. Schauen wir auf eine Masse, die senkrecht an einer Feder hängt."
+},
+{
+"id": "f2",
+"kap": "Und das Eigengewicht?",
+"t": "Das Gewicht dehnt die Feder um die statische Verschiebung. In dieser Lage heben sich Gewicht und Federkraft genau auf."
+},
+{
+"id": "f3",
+"kap": "Und das Eigengewicht?",
+"t": "Zählen wir u ab dieser Gleichgewichtslage, kürzt sich das Gewicht aus der Gleichung heraus. Es verschiebt die Mittellage, aber nicht den Takt."
+},
+{
+"id": "g1",
+"kap": "Die Lösung",
+"t": "Zurück zu unserem Turm. Das Seil ist gekappt, die Last ist also null. Und die Dämpfung lassen wir heute weg, sie bekommt eine eigene Vorlesung."
+},
+{
+"id": "g2",
+"kap": "Die Lösung",
+"t": "Übrig bleibt: m mal Beschleunigung plus k mal u ist gleich null. Teilen wir durch m, dann sehen wir: Die Beschleunigung ist minus k durch m mal u."
+},
+{
+"id": "g3",
+"kap": "Die Lösung",
+"t": "Wir suchen also eine Funktion, die beim zweimaligen Ableiten wieder sich selbst ergibt, nur mit einem negativen Faktor. Genau das können Cosinus und Sinus."
+},
+{
+"id": "g4",
+"kap": "Die Lösung",
+"t": "Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Der Vergleich zeigt: Omega Quadrat muss k durch m sein."
+},
+{
+"id": "g5",
+"kap": "Die Lösung",
+"t": "Das ist das wichtigste Ergebnis dieser Vorlesung. Die Eigenkreisfrequenz ist die Wurzel aus k durch m."
+},
+{
+"id": "g6",
+"kap": "Die Lösung",
+"t": "Steifer heißt schneller. Schwerer heißt langsamer. Und wie stark wir am Anfang ziehen, kommt in der Formel gar nicht vor."
+},
+{
+"id": "h1",
+"kap": "Anfangsbedingungen",
+"t": "Offen ist noch, wie groß der Ausschlag wird. Das legt der Start fest, und zwar mit zwei Angaben: der Anfangsverschiebung u null und der Anfangsgeschwindigkeit v null."
+},
+{
+"id": "h2",
+"kap": "Anfangsbedingungen",
+"t": "Loslassen aus der Ruhe ergibt einen reinen Cosinus. Ein Stoß aus der Ruhelage ergibt einen reinen Sinus mit der Amplitude v null durch omega."
+},
+{
+"id": "h3",
+"kap": "Anfangsbedingungen",
+"t": "Passiert beides zugleich, addieren sich die zwei Anteile wieder zu einer einzigen Schwingung. Ihre Amplitude folgt aus dem Satz des Pythagoras: die Wurzel aus u null Quadrat plus v null durch omega im Quadrat."
+},
+{
+"id": "i1",
+"kap": "Omega, f und T",
+"t": "Drei Größen beschreiben denselben Takt. Die Kreisfrequenz omega misst den Winkel pro Sekunde, in Radiant pro Sekunde."
+},
+{
+"id": "i2",
+"kap": "Omega, f und T",
+"t": "Die Frequenz f zählt die vollen Schwingungen pro Sekunde, in Hertz. Eine volle Schwingung sind zwei Pi. Also ist f gleich omega durch zwei Pi."
+},
+{
+"id": "i3",
+"kap": "Omega, f und T",
+"t": "Und die Periode T ist die Dauer einer vollen Schwingung. Sie ist eins durch f."
+},
+{
+"id": "j1",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Rechnen wir unseren Turm durch. Der gefüllte Behälter wiegt zweihundert Tonnen. Der Schaft ist zwanzig Meter hoch und aus Stahlbeton. E und I stehen im Bild."
+},
+{
+"id": "j2",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Schritt eins, die Steifigkeit. Drei E I durch h hoch drei ergibt rund zwanzigtausend Kilonewton pro Meter."
+},
+{
+"id": "j3",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Schritt zwei, die Eigenkreisfrequenz. Hier passieren die meisten Fehler, deshalb rechnen wir in Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend ist hundert. Die Wurzel daraus: zehn Radiant pro Sekunde."
+},
+{
+"id": "j4",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Schritt drei, Frequenz und Periode. Zehn durch zwei Pi sind rund eins Komma sechs Hertz. Eine Schwingung dauert also etwa null Komma sechs Sekunden."
+},
+{
+"id": "j5",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und bewegt sich mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter."
+},
+{
+"id": "j6",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Pythagoras liefert die Amplitude: zwei Komma fünf Zentimeter."
+},
+{
+"id": "j7",
+"kap": "Beispiel: unser Wasserturm",
+"t": "Und was bringt uns das? Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden."
+},
+{
+"id": "k1",
+"kap": "Stimmt das Modell?",
+"t": "Was passiert, wenn der Behälter leer ist und nur noch achtzig Tonnen wiegt? Schätze zuerst: Wird der Turm schneller oder langsamer?"
+},
+{
+"id": "k2",
+"kap": "Stimmt das Modell?",
+"t": "Er wird schneller, zweieinhalb statt eins Komma sechs Hertz. Ein und dasselbe Bauwerk kann also verschiedene Eigenfrequenzen haben."
+},
+{
+"id": "k3",
+"kap": "Stimmt das Modell?",
+"t": "Und wo ist unser Modell ungenau? Wir haben die Masse des Schafts vernachlässigt. Rechnet man sie näherungsweise mit, sinkt die Frequenz hier um rund fünf Prozent. Für eine erste Abschätzung ist das in Ordnung. Aber man muss es wissen."
+},
+{
+"id": "l1",
+"kap": "Typische Fehler",
+"t": "Drei Fehler solltest du vermeiden. Erstens: Kilonewton und Kilogramm mischen. Nimm Newton mit Kilogramm, oder Kilonewton mit Tonnen."
+},
+{
+"id": "l2",
+"kap": "Typische Fehler",
+"t": "Zweitens: omega und f verwechseln. Dazwischen liegt der Faktor zwei Pi, also mehr als sechs."
+},
+{
+"id": "l3",
+"kap": "Typische Fehler",
+"t": "Drittens: glauben, doppelte Steifigkeit bedeute doppelte Frequenz. Wegen der Wurzel brauchst du dafür die vierfache Steifigkeit."
+},
+{
+"id": "m1",
+"kap": "Zusammenfassung",
+"t": "Fassen wir zusammen. Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung zeigte uns den Takt: die Wurzel aus k durch m."
+},
+{
+"id": "m2",
+"kap": "Zusammenfassung",
+"t": "Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Die Lösung steht in der Beschreibung."
+},
+{
+"id": "m3",
+"kap": "Zusammenfassung",
+"t": "Unser Turm würde nach dieser Rechnung ewig weiterschwingen. In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell, klären wir in Vorlesung zwei."
+}
+]
