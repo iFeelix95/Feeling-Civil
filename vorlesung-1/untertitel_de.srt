@@ -1,621 +1,727 @@
 1
-00:00:02,200 --> 00:00:06,015
-Wir ziehen diesen Wasserturm mit einem
-Seil ein kleines Stück zur Seite.
+00:00:02,200 --> 00:00:03,911
+Machen wir ein Experiment!
 
 2
-00:00:06,065 --> 00:00:08,128
-Und dann kappen wir das Seil.
+00:00:03,961 --> 00:00:06,157
+Wir ziehen diesen Wasserturm
+mit einem Seil zur Seite.
 
 3
-00:00:09,928 --> 00:00:13,523
-Der Turm schwingt. Und zwar in
-einem ganz bestimmten Takt.
+00:00:06,207 --> 00:00:08,653
+Und jetzt? Kappen wir das Seil!
 
 4
-00:00:13,573 --> 00:00:16,457
-Ziehen wir stärker, wird
-der Ausschlag größer.
+00:00:10,203 --> 00:00:12,445
+Er schwingt! Und jetzt wird es spannend:
 
 5
-00:00:16,507 --> 00:00:17,733
-Der Takt bleibt gleich.
+00:00:12,495 --> 00:00:14,850
+Ziehen wir stärker,
+schwingt er weiter aus.
 
 6
-00:00:19,133 --> 00:00:21,383
-Woher kennt der Turm seinen Takt?
+00:00:14,900 --> 00:00:17,235
+Aber der Takt? Der bleibt exakt gleich!
 
 7
-00:00:21,433 --> 00:00:24,471
-Am Ende dieser Vorlesung
-kannst du ihn ausrechnen.
+00:00:18,185 --> 00:00:19,667
+Woher weiß der Turm das?
 
 8
-00:00:24,521 --> 00:00:26,433
-Du brauchst dafür nur zwei Zahlen.
+00:00:19,717 --> 00:00:21,334
+Genau das rechnest du heute selbst aus.
 
 9
-00:00:27,533 --> 00:00:31,071
+00:00:21,384 --> 00:00:23,361
+Und du brauchst dafür nur zwei Zahlen!
+
+10
+00:00:25,311 --> 00:00:28,644
 Der echte Turm besteht aus
 Beton, Stahl und Wasser.
 
-10
-00:00:31,121 --> 00:00:32,916
-So genau brauchen wir ihn nicht.
-
 11
-00:00:32,966 --> 00:00:36,804
-Wir suchen das einfachste Modell, das
-sein Verhalten noch richtig beschreibt.
+00:00:28,694 --> 00:00:30,464
+Müssen wir das alles berechnen?
 
 12
-00:00:37,404 --> 00:00:40,318
-Fast die ganze Masse
-sitzt oben im Behälter.
+00:00:30,514 --> 00:00:34,789
+Nein! Wir suchen das einfachste Modell, das
+sein Verhalten noch richtig beschreibt.
 
 13
-00:00:40,368 --> 00:00:42,769
-Also fassen wir sie in
-einem Punkt zusammen:
+00:00:35,239 --> 00:00:36,262
+Wo sitzt die Masse?
 
 14
-00:00:42,819 --> 00:00:43,593
-der Masse m.
+00:00:36,312 --> 00:00:38,014
+Fast komplett oben im Behälter!
 
 15
-00:00:44,193 --> 00:00:47,541
-Der Schaft hält dagegen, wenn
-sich der Behälter verschiebt.
+00:00:38,064 --> 00:00:40,403
+Also fassen wir sie in einem
+einzigen Punkt zusammen:
 
 16
-00:00:47,591 --> 00:00:50,549
-Er wirkt wie eine Feder
-mit der Steifigkeit k.
+00:00:40,453 --> 00:00:41,302
+der Masse m.
 
 17
-00:00:50,599 --> 00:00:54,427
-Sie sagt uns, wie viel Kraft wir für
-einen Meter Verschiebung bräuchten.
+00:00:41,752 --> 00:00:44,598
+Und was passiert, wenn sich
+der Behälter verschiebt?
 
 18
-00:00:55,027 --> 00:00:59,890
-Und weil jede Schwingung irgendwann abklingt,
-kommt ein Dämpfer mit der Konstante c dazu.
+00:00:44,648 --> 00:00:46,748
+Der Schaft hält dagegen,
+genau wie eine Feder!
 
 19
-00:01:00,490 --> 00:01:04,772
-Um die Lage der Masse zu beschreiben,
-genügt jetzt eine einzige Größe:
+00:00:46,798 --> 00:00:48,355
+Sie hat die Steifigkeit k.
 
 20
-00:01:04,822 --> 00:01:06,899
-die horizontale Verschiebung u.
+00:00:48,405 --> 00:00:51,987
+Und die sagt uns, wie viel Kraft wir
+für einen Meter Verschiebung bräuchten.
 
 21
-00:01:06,949 --> 00:01:08,539
-Das nennen wir einen Freiheitsgrad.
+00:00:52,437 --> 00:00:55,781
+Jetzt fehlt noch etwas, denn jede
+Schwingung klingt irgendwann ab.
 
 22
-00:01:08,589 --> 00:01:11,569
+00:00:55,831 --> 00:00:58,888
+Dafür kommt ein Dämpfer
+dazu, mit der Konstante c.
+
+23
+00:00:59,338 --> 00:01:00,475
+Und das Schöne ist:
+
+24
+00:01:00,525 --> 00:01:05,567
+Um die Lage der Masse zu beschreiben, genügt eine
+einzige Größe, die horizontale Verschiebung u!
+
+25
+00:01:05,617 --> 00:01:07,794
+Das nennen wir einen Freiheitsgrad.
+
+26
+00:01:07,844 --> 00:01:10,530
 Und das ganze Modell
 heißt Einmassenschwinger.
 
-23
-00:01:13,469 --> 00:01:16,236
-Die Steifigkeit kennst
-du aus der Baustatik.
+27
+00:01:12,080 --> 00:01:15,025
+Die Steifigkeit kennst du schon,
+und zwar aus der Baustatik!
 
-24
-00:01:16,286 --> 00:01:18,103
-Der Schaft ist ein Kragarm.
+28
+00:01:15,075 --> 00:01:17,395
+Der Schaft ist nichts
+anderes als ein Kragarm.
 
-25
-00:01:18,153 --> 00:01:23,785
+29
+00:01:17,445 --> 00:01:22,662
 Eine Kraft F an der Spitze verschiebt ihn um
 F mal h hoch drei, geteilt durch drei E I.
 
-26
-00:01:24,385 --> 00:01:26,802
-Steifigkeit ist Kraft durch Verschiebung.
-
-27
-00:01:26,852 --> 00:01:29,703
-Also ist k gleich drei
-E I durch h hoch drei.
-
-28
-00:01:30,903 --> 00:01:33,599
-Achte auf das hoch drei.
-
-29
-00:01:33,649 --> 00:01:38,111
-Ein doppelt so hoher Schaft ist nicht
-halb so steif, sondern achtmal weicher.
-
 30
-00:01:38,711 --> 00:01:41,088
-Auch die Lagerung zählt.
+00:01:23,112 --> 00:01:25,994
+Und Steifigkeit heißt:
+Kraft durch Verschiebung.
 
 31
-00:01:41,138 --> 00:01:48,057
-Bei einem Rahmen mit starrem Riegel und zwei eingespannten
-Stützen ist k gleich vierundzwanzig E I durch h hoch drei.
+00:01:26,044 --> 00:01:29,048
+Also ist k gleich drei
+E I durch h hoch drei!
 
 32
-00:01:48,107 --> 00:01:51,689
-Das Modell bleibt gleich, nur
-die Zahl für k ändert sich.
+00:01:29,898 --> 00:01:32,572
+Achte auf das hoch drei,
+das hat es in sich!
 
 33
-00:01:52,789 --> 00:01:57,932
-Jetzt suchen wir eine Gleichung, die beschreibt,
-wie sich die Masse zu jedem Zeitpunkt bewegt.
+00:01:32,622 --> 00:01:35,503
+Ein doppelt so hoher Schaft
+ist nicht etwa halb so steif.
 
 34
-00:01:58,532 --> 00:02:01,098
-Dafür schneiden wir die Masse frei.
+00:01:35,553 --> 00:01:37,047
+Er ist achtmal weicher!
 
 35
-00:02:01,148 --> 00:02:04,598
-Von außen wirkt die
-zeitabhängige Last p von t.
+00:01:37,797 --> 00:01:39,746
+Auch die Lagerung zählt.
 
 36
-00:02:04,648 --> 00:02:07,461
-Dagegen halten die Federkraft
-und die Dämpfungskraft.
+00:01:39,796 --> 00:01:43,949
+Nehmen wir einen Rahmen mit starrem
+Riegel und zwei eingespannten Stützen.
 
 37
-00:02:08,061 --> 00:02:11,451
+00:01:43,999 --> 00:01:47,230
+Hier ist k gleich vierundzwanzig
+E I durch h hoch drei.
+
+38
+00:01:47,280 --> 00:01:50,612
+Das Modell bleibt also gleich,
+nur die Zahl für k ändert sich!
+
+39
+00:01:51,562 --> 00:01:53,004
+Jetzt wird es ernst!
+
+40
+00:01:53,054 --> 00:01:56,949
+Wir suchen eine Gleichung, die uns für jeden
+Zeitpunkt verrät, wie sich die Masse bewegt.
+
+41
+00:01:57,399 --> 00:01:59,718
+Der Trick dabei: Wir
+schneiden die Masse frei.
+
+42
+00:01:59,768 --> 00:02:01,790
+Was zieht und drückt an ihr?
+
+43
+00:02:01,840 --> 00:02:04,063
+Von außen die zeitabhängige Last p von t.
+
+44
+00:02:04,113 --> 00:02:06,950
+Und dagegen halten die Federkraft
+und die Dämpfungskraft.
+
+45
+00:02:07,400 --> 00:02:09,433
 Nach rechts zählen wir
 die Verschiebung positiv.
 
-38
-00:02:11,501 --> 00:02:13,890
-Dann liefert das zweite Newtonsche Gesetz:
+46
+00:02:09,483 --> 00:02:12,339
+Und jetzt kommt das
+zweite Gesetz von Newton:
 
-39
-00:02:13,940 --> 00:02:18,712
+47
+00:02:12,389 --> 00:02:16,454
 Last minus Federkraft minus Dämpfungskraft
-ist gleich Masse mal Beschleunigung.
+ist gleich Masse mal Beschleunigung!
 
-40
-00:02:19,312 --> 00:02:24,262
+48
+00:02:16,904 --> 00:02:19,042
+Und wie groß sind diese Kräfte?
+
+49
+00:02:19,092 --> 00:02:22,789
 Bei linear-elastischem Verhalten ist die
 Federkraft proportional zur Verschiebung.
 
-41
-00:02:24,312 --> 00:02:28,588
-Bei viskoser Dämpfung ist die Dämpfungskraft
+50
+00:02:22,839 --> 00:02:26,895
+Und bei viskoser Dämpfung ist die Dämpfungskraft
 proportional zur Geschwindigkeit.
 
-42
-00:02:29,188 --> 00:02:35,535
-Einsetzen, umstellen, fertig: Trägheit plus
+51
+00:02:27,345 --> 00:02:33,263
+Einsetzen, umstellen, fertig! Trägheit plus
 Dämpfung plus Steifigkeit ist gleich Last.
 
-43
-00:02:35,585 --> 00:02:36,980
-Das ist die Bewegungsgleichung.
+52
+00:02:33,313 --> 00:02:35,323
+Da ist sie: die Bewegungsgleichung!
 
-44
-00:02:39,484 --> 00:02:43,938
+53
+00:02:36,773 --> 00:02:41,120
 Mathematisch ist das eine lineare
 Differentialgleichung zweiter Ordnung.
 
-45
-00:02:43,988 --> 00:02:48,046
-Anschaulich ist es ein Kräftegleichgewicht,
-das in jedem Augenblick gilt.
+54
+00:02:41,170 --> 00:02:45,673
+Und für uns? Ein Kräftegleichgewicht,
+und zwar in jedem einzelnen Augenblick!
 
-46
-00:02:50,146 --> 00:02:52,410
+55
+00:02:47,323 --> 00:02:48,960
+Jetzt bist du dran!
+
+56
+00:02:49,010 --> 00:02:50,741
 Halte kurz an und überlege:
 
-47
-00:02:52,460 --> 00:02:55,286
+57
+00:02:50,791 --> 00:02:52,868
 Wo im Schwingungszyklus
 ist die Federkraft null?
 
-48
-00:02:55,336 --> 00:02:57,178
-Und wo die Dämpfungskraft?
+58
+00:02:52,918 --> 00:02:55,029
+Und wo ist es die Dämpfungskraft?
 
-49
-00:03:02,978 --> 00:03:07,180
+59
+00:03:00,679 --> 00:03:02,852
+Und, hattest du es?
+
+60
+00:03:02,902 --> 00:03:06,901
 Die Federkraft verschwindet in der
 Ruhelage, denn dort ist u gleich null.
 
-50
-00:03:07,230 --> 00:03:10,166
-Die Dämpfungskraft verschwindet
-an den Umkehrpunkten.
+61
+00:03:06,951 --> 00:03:11,063
+Die Dämpfungskraft verschwindet an den Umkehrpunkten,
+denn dort steht der Turm für einen Moment still!
 
-51
-00:03:10,216 --> 00:03:12,427
-Dort steht der Turm für
-einen Moment still.
+62
+00:03:12,013 --> 00:03:14,727
+Moment mal, wo ist eigentlich
+das Eigengewicht geblieben?
 
-52
-00:03:13,527 --> 00:03:16,481
-Vielleicht fragst du dich,
-wo das Eigengewicht bleibt.
+63
+00:03:14,777 --> 00:03:18,168
+Gute Frage! Schauen wir auf eine Masse,
+die senkrecht an einer Feder hängt.
 
-53
-00:03:16,531 --> 00:03:19,535
-Schauen wir auf eine Masse, die
-senkrecht an einer Feder hängt.
-
-54
-00:03:20,135 --> 00:03:23,624
-Das Gewicht dehnt die Feder um
+64
+00:03:18,618 --> 00:03:21,744
+Ihr Gewicht dehnt die Feder um
 die statische Verschiebung.
 
-55
-00:03:23,674 --> 00:03:26,993
-In dieser Lage heben sich Gewicht
-und Federkraft genau auf.
+65
+00:03:21,794 --> 00:03:25,374
+Und genau in dieser Lage heben
+sich Gewicht und Federkraft auf.
 
-56
-00:03:27,593 --> 00:03:33,185
+66
+00:03:25,824 --> 00:03:27,161
+Und jetzt pass auf:
+
+67
+00:03:27,211 --> 00:03:31,581
 Zählen wir u ab dieser Gleichgewichtslage, kürzt
-sich das Gewicht aus der Gleichung heraus.
+sich das Gewicht aus der Gleichung heraus!
 
-57
-00:03:33,235 --> 00:03:35,914
-Es verschiebt die Mittellage,
-aber nicht den Takt.
+68
+00:03:31,631 --> 00:03:34,179
+Es verschiebt also die
+Mittellage, aber nicht den Takt.
 
-58
-00:03:38,514 --> 00:03:40,269
+69
+00:03:36,029 --> 00:03:37,908
 Zurück zu unserem Turm.
 
-59
-00:03:40,319 --> 00:03:43,171
+70
+00:03:37,958 --> 00:03:40,357
 Das Seil ist gekappt,
 die Last ist also null.
 
-60
-00:03:43,221 --> 00:03:47,025
-Und die Dämpfung lassen wir heute weg,
-sie bekommt eine eigene Vorlesung.
+71
+00:03:40,407 --> 00:03:44,562
+Und die Dämpfung? Die lassen wir heute
+weg, sie bekommt ihre eigene Vorlesung.
 
-61
-00:03:47,625 --> 00:03:52,573
-Übrig bleibt: m mal Beschleunigung
+72
+00:03:45,012 --> 00:03:49,654
+Was bleibt übrig? m mal Beschleunigung
 plus k mal u ist gleich null.
 
-62
-00:03:52,623 --> 00:03:55,192
+73
+00:03:49,704 --> 00:03:51,604
 Teilen wir durch m, dann sehen wir:
 
-63
-00:03:55,242 --> 00:03:58,016
+74
+00:03:51,654 --> 00:03:54,808
 Die Beschleunigung ist
 minus k durch m mal u.
 
-64
-00:03:58,616 --> 00:04:05,599
-Wir suchen also eine Funktion, die beim zweimaligen Ableiten
-wieder sich selbst ergibt, nur mit einem negativen Faktor.
+75
+00:03:55,258 --> 00:03:57,132
+Jetzt kommt ein kleines Rätsel!
 
-65
-00:04:05,649 --> 00:04:07,969
-Genau das können Cosinus und Sinus.
+76
+00:03:57,182 --> 00:04:02,550
+Welche Funktion ergibt beim zweimaligen Ableiten
+wieder sich selbst, nur mit einem negativen Faktor?
 
-66
-00:04:09,169 --> 00:04:14,756
+77
+00:04:02,600 --> 00:04:04,599
+Genau: Cosinus und Sinus!
+
+78
+00:04:05,549 --> 00:04:07,107
+Probieren wir es aus!
+
+79
+00:04:07,157 --> 00:04:11,873
 Leiten wir Cosinus omega t zweimal ab,
 entsteht der Faktor minus omega Quadrat.
 
-67
-00:04:14,806 --> 00:04:18,596
-Der Vergleich zeigt: Omega
-Quadrat muss k durch m sein.
+80
+00:04:11,923 --> 00:04:13,074
+Und der Vergleich zeigt:
 
-68
-00:04:19,196 --> 00:04:22,105
-Das ist das wichtigste
-Ergebnis dieser Vorlesung.
+81
+00:04:13,124 --> 00:04:15,477
+Omega Quadrat muss k durch m sein!
 
-69
-00:04:22,155 --> 00:04:25,452
+82
+00:04:15,927 --> 00:04:19,087
+Und das ist es, das wichtigste
+Ergebnis dieser Vorlesung!
+
+83
+00:04:19,137 --> 00:04:22,309
 Die Eigenkreisfrequenz ist
 die Wurzel aus k durch m.
 
-70
-00:04:27,652 --> 00:04:30,458
+84
+00:04:24,359 --> 00:04:25,787
+Was sagt uns das?
+
+85
+00:04:25,837 --> 00:04:28,575
 Steifer heißt schneller.
 Schwerer heißt langsamer.
 
-71
-00:04:30,508 --> 00:04:34,703
-Und wie stark wir am Anfang ziehen,
-kommt in der Formel gar nicht vor.
+86
+00:04:28,625 --> 00:04:30,740
+Und wie stark wir am Anfang ziehen?
 
-72
-00:04:37,517 --> 00:04:40,196
-Offen ist noch, wie groß
-der Ausschlag wird.
+87
+00:04:30,790 --> 00:04:32,438
+Das kommt in der Formel gar nicht vor!
 
-73
-00:04:40,246 --> 00:04:43,122
-Das legt der Start fest,
-und zwar mit zwei Angaben:
+88
+00:04:34,188 --> 00:04:36,728
+Aber wie groß wird der Ausschlag?
 
-74
-00:04:43,172 --> 00:04:46,889
-der Anfangsverschiebung u null und
-der Anfangsgeschwindigkeit v null.
+89
+00:04:36,778 --> 00:04:39,066
+Das hängt davon ab, wie
+die Schwingung beginnt.
 
-75
-00:04:47,489 --> 00:04:51,364
-Loslassen aus der Ruhe
-ergibt einen reinen Cosinus.
+90
+00:04:39,116 --> 00:04:40,830
+Wir brauchen dafür zwei Angaben:
 
-76
-00:04:51,414 --> 00:04:57,107
-Ein Stoß aus der Ruhelage ergibt einen reinen
-Sinus mit der Amplitude v null durch omega.
+91
+00:04:40,880 --> 00:04:44,266
+die Anfangsverschiebung u null und
+die Anfangsgeschwindigkeit v null.
 
-77
-00:04:57,707 --> 00:05:03,152
-Passiert beides zugleich, addieren sich die zwei
-Anteile wieder zu einer einzigen Schwingung.
+92
+00:04:44,716 --> 00:04:46,374
+Loslassen aus der Ruhe?
 
-78
-00:05:03,202 --> 00:05:06,187
-Ihre Amplitude folgt aus
-dem Satz des Pythagoras:
+93
+00:04:46,424 --> 00:04:48,206
+Das ergibt einen reinen Cosinus.
 
-79
-00:05:06,237 --> 00:05:10,251
+94
+00:04:48,256 --> 00:04:49,834
+Ein Stoß aus der Ruhelage?
+
+95
+00:04:49,884 --> 00:04:53,611
+Das ergibt einen reinen Sinus, mit
+der Amplitude v null durch omega.
+
+96
+00:04:54,061 --> 00:04:56,269
+Und wenn beides zugleich passiert?
+
+97
+00:04:56,319 --> 00:04:59,685
+Dann addieren sich die zwei Anteile
+wieder zu einer einzigen Schwingung!
+
+98
+00:04:59,735 --> 00:05:03,946
+Ihre Amplitude liefert ein alter
+Bekannter, der Satz des Pythagoras:
+
+99
+00:05:03,996 --> 00:05:08,174
 die Wurzel aus u null Quadrat plus
 v null durch omega im Quadrat.
 
-80
-00:05:13,351 --> 00:05:15,788
-Drei Größen beschreiben denselben Takt.
+100
+00:05:10,524 --> 00:05:12,419
+Drei Größen, ein Takt!
 
-81
-00:05:15,838 --> 00:05:20,222
+101
+00:05:12,469 --> 00:05:16,227
 Die Kreisfrequenz omega misst den Winkel
 pro Sekunde, in Radiant pro Sekunde.
 
-82
-00:05:20,822 --> 00:05:25,113
+102
+00:05:16,677 --> 00:05:20,299
 Die Frequenz f zählt die vollen
 Schwingungen pro Sekunde, in Hertz.
 
-83
-00:05:25,163 --> 00:05:27,212
+103
+00:05:20,349 --> 00:05:22,177
 Eine volle Schwingung sind zwei Pi.
 
-84
-00:05:27,262 --> 00:05:29,754
+104
+00:05:22,227 --> 00:05:24,248
 Also ist f gleich omega durch zwei Pi.
 
-85
-00:05:30,354 --> 00:05:33,560
-Und die Periode T ist die
-Dauer einer vollen Schwingung.
+105
+00:05:24,698 --> 00:05:27,726
+Und wie lange dauert
+eine volle Schwingung?
 
-86
-00:05:33,610 --> 00:05:34,809
-Sie ist eins durch f.
+106
+00:05:27,776 --> 00:05:31,303
+Das sagt uns die Periode T, und
+sie ist einfach eins durch f!
 
-87
-00:05:37,109 --> 00:05:39,273
-Rechnen wir unseren Turm durch.
+107
+00:05:33,153 --> 00:05:36,494
+So, genug Theorie, jetzt
+rechnen wir unseren Turm durch!
 
-88
-00:05:39,323 --> 00:05:42,153
+108
+00:05:36,544 --> 00:05:39,026
 Der gefüllte Behälter
 wiegt zweihundert Tonnen.
 
-89
-00:05:42,203 --> 00:05:45,308
+109
+00:05:39,076 --> 00:05:41,945
 Der Schaft ist zwanzig Meter
 hoch und aus Stahlbeton.
 
-90
-00:05:45,358 --> 00:05:46,906
+110
+00:05:41,995 --> 00:05:43,883
 E und I stehen im Bild.
 
-91
-00:05:48,506 --> 00:05:50,915
-Schritt eins, die Steifigkeit.
+111
+00:05:44,933 --> 00:05:47,605
+Schritt eins: die Steifigkeit.
 
-92
-00:05:50,965 --> 00:05:55,803
-Drei E I durch h hoch drei ergibt rund
-zwanzigtausend Kilonewton pro Meter.
+112
+00:05:47,655 --> 00:05:52,556
+Drei E I durch h hoch drei, das sind rund
+zwanzigtausend Kilonewton pro Meter!
 
-93
-00:05:57,303 --> 00:06:00,008
-Schritt zwei, die Eigenkreisfrequenz.
+113
+00:05:53,706 --> 00:05:55,820
+Achtung, hier macht man
+leicht einen Fehler:
 
-94
-00:06:00,058 --> 00:06:04,872
-Hier passieren die meisten Fehler, deshalb
-rechnen wir in Newton und Kilogramm.
+114
+00:05:55,870 --> 00:05:58,460
+die Einheiten! Wir nehmen
+Newton und Kilogramm.
 
-95
-00:06:04,922 --> 00:06:08,359
+115
+00:05:58,510 --> 00:06:01,543
 Zwanzig Millionen durch
-zweihunderttausend ist hundert.
+zweihunderttausend, das ist hundert.
 
-96
-00:06:08,409 --> 00:06:11,651
-Die Wurzel daraus: zehn
-Radiant pro Sekunde.
+116
+00:06:01,593 --> 00:06:03,450
+Jetzt noch die Wurzel, und da ist sie:
 
-97
-00:06:13,451 --> 00:06:15,762
-Schritt drei, Frequenz und Periode.
+117
+00:06:03,500 --> 00:06:05,338
+zehn Radiant pro Sekunde!
 
-98
-00:06:15,812 --> 00:06:19,143
-Zehn durch zwei Pi sind rund
-eins Komma sechs Hertz.
+118
+00:06:06,588 --> 00:06:07,531
+Und was heißt das?
 
-99
-00:06:19,193 --> 00:06:22,394
-Eine Schwingung dauert also
+119
+00:06:07,581 --> 00:06:10,489
+Zehn durch zwei Pi, das sind
+rund eins Komma sechs Hertz.
+
+120
+00:06:10,539 --> 00:06:13,862
+Eine Schwingung dauert also nur
 etwa null Komma sechs Sekunden.
 
-100
-00:06:25,394 --> 00:06:33,103
-Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und
-bewegt sich mit fünfzehn Zentimetern pro Sekunde nach außen.
+121
+00:06:13,912 --> 00:06:16,225
+Schau hin: Genau so schnell
+schwingt unser Turm!
 
-101
-00:06:33,153 --> 00:06:38,262
+122
+00:06:19,275 --> 00:06:25,320
+Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und
+schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen.
+
+123
+00:06:25,370 --> 00:06:29,058
 Der zweite Anteil ist dann fünfzehn durch
 zehn, also eins Komma fünf Zentimeter.
 
-102
-00:06:39,462 --> 00:06:41,948
-Pythagoras liefert die Amplitude:
+124
+00:06:30,008 --> 00:06:32,898
+Und Pythagoras liefert die Amplitude:
 
-103
-00:06:41,998 --> 00:06:43,912
-zwei Komma fünf Zentimeter.
+125
+00:06:32,948 --> 00:06:35,202
+zwei Komma fünf Zentimeter!
 
-104
-00:06:45,312 --> 00:06:46,701
-Und was bringt uns das?
+126
+00:06:36,352 --> 00:06:38,640
+Klingt nach wenig? Von wegen!
 
-105
-00:06:46,751 --> 00:06:50,432
+127
+00:06:38,690 --> 00:06:42,010
 Mal Steifigkeit sind das fünfhundert
 Kilonewton an der Spitze.
 
-106
-00:06:50,482 --> 00:06:54,724
+128
+00:06:42,060 --> 00:06:45,937
 Mal zwanzig Meter Höhe ergibt das
 zehntausend Kilonewtonmeter am Fuß.
 
-107
-00:06:54,774 --> 00:06:57,505
+129
+00:06:45,987 --> 00:06:48,218
 Aus einer Schwingung ist eine
-Bemessungsgröße geworden.
+Bemessungsgröße geworden!
 
-108
-00:07:00,605 --> 00:07:05,005
-Was passiert, wenn der Behälter leer
-ist und nur noch achtzig Tonnen wiegt?
+130
+00:06:50,768 --> 00:06:56,459
+Kleine Wette: Was passiert, wenn der Behälter
+leer ist und nur noch achtzig Tonnen wiegt?
 
-109
-00:07:05,055 --> 00:07:08,343
-Schätze zuerst: Wird der Turm
+131
+00:06:56,509 --> 00:06:59,065
+Schätze zuerst! Wird der Turm
 schneller oder langsamer?
 
-110
-00:07:12,143 --> 00:07:16,109
-Er wird schneller, zweieinhalb
+132
+00:07:02,715 --> 00:07:06,586
+Er wird schneller! Zweieinhalb
 statt eins Komma sechs Hertz.
 
-111
-00:07:16,159 --> 00:07:20,222
+133
+00:07:06,636 --> 00:07:10,526
 Ein und dasselbe Bauwerk kann also
 verschiedene Eigenfrequenzen haben.
 
-112
-00:07:22,322 --> 00:07:24,764
-Und wo ist unser Modell ungenau?
+134
+00:07:11,976 --> 00:07:14,181
+Und wo schummelt unser Modell?
 
-113
-00:07:24,814 --> 00:07:27,348
+135
+00:07:14,231 --> 00:07:16,292
 Wir haben die Masse des
-Schafts vernachlässigt.
+Schafts weggelassen!
 
-114
-00:07:27,398 --> 00:07:31,705
+136
+00:07:16,342 --> 00:07:20,297
 Rechnet man sie näherungsweise mit, sinkt
 die Frequenz hier um rund fünf Prozent.
 
-115
-00:07:31,755 --> 00:07:34,476
+137
+00:07:20,347 --> 00:07:22,924
 Für eine erste Abschätzung
 ist das in Ordnung.
 
-116
-00:07:34,526 --> 00:07:35,646
-Aber man muss es wissen.
+138
+00:07:22,974 --> 00:07:23,969
+Aber man muss es wissen!
 
-117
-00:07:37,746 --> 00:07:39,882
-Drei Fehler solltest du vermeiden.
+139
+00:07:25,619 --> 00:07:28,421
+Drei Fehler kosten in der
+Prüfung richtig Punkte!
 
-118
-00:07:39,932 --> 00:07:42,808
+140
+00:07:28,471 --> 00:07:31,108
 Erstens: Kilonewton und Kilogramm mischen.
 
-119
-00:07:42,858 --> 00:07:45,966
+141
+00:07:31,158 --> 00:07:34,287
 Nimm Newton mit Kilogramm,
 oder Kilonewton mit Tonnen.
 
-120
-00:07:47,366 --> 00:07:50,445
+142
+00:07:35,337 --> 00:07:37,723
 Zweitens: omega und f verwechseln.
 
-121
-00:07:50,495 --> 00:07:53,885
-Dazwischen liegt der Faktor
-zwei Pi, also mehr als sechs.
+143
+00:07:37,773 --> 00:07:39,478
+Dazwischen liegt der Faktor zwei Pi.
 
-122
-00:07:55,285 --> 00:08:00,320
+144
+00:07:39,528 --> 00:07:42,356
+Dein Ergebnis wäre also um mehr
+als das Sechsfache falsch!
+
+145
+00:07:43,406 --> 00:07:48,361
 Drittens: glauben, doppelte
 Steifigkeit bedeute doppelte Frequenz.
 
-123
-00:08:00,370 --> 00:08:03,527
-Wegen der Wurzel brauchst du
-dafür die vierfache Steifigkeit.
+146
+00:07:48,411 --> 00:07:53,200
+Falsch! Wegen der Wurzel brauchst
+du dafür die vierfache Steifigkeit.
 
-124
-00:08:05,627 --> 00:08:11,105
-Fassen wir zusammen. Aus dem Tragwerk wurde ein
-Modell mit Masse, Dämpfung und Steifigkeit.
+147
+00:07:54,950 --> 00:07:56,735
+Was haben wir heute geschafft?
 
-125
-00:08:11,155 --> 00:08:13,228
+148
+00:07:56,785 --> 00:08:00,807
+Aus dem Tragwerk wurde ein Modell
+mit Masse, Dämpfung und Steifigkeit.
+
+149
+00:08:00,857 --> 00:08:02,560
 Newton lieferte die Bewegungsgleichung.
 
-126
-00:08:13,278 --> 00:08:15,631
-Und ihre Lösung zeigte uns den Takt:
+150
+00:08:02,610 --> 00:08:04,960
+Und ihre Lösung verrät uns den Takt:
 
-127
-00:08:15,681 --> 00:08:17,291
-die Wurzel aus k durch m.
+151
+00:08:05,010 --> 00:08:06,716
+die Wurzel aus k durch m!
 
-128
-00:08:18,491 --> 00:08:26,255
-Jetzt du: Ein Rahmen trägt vierzig Tonnen und hat eine
+152
+00:08:07,866 --> 00:08:13,762
+Und jetzt du! Ein Rahmen trägt vierzig Tonnen und hat eine
 Steifigkeit von sechzehntausend Kilonewton pro Meter.
 
-129
-00:08:26,305 --> 00:08:28,129
+153
+00:08:13,812 --> 00:08:15,438
 Wie lange dauert eine Schwingung?
 
-130
-00:08:28,179 --> 00:08:29,915
-Die Lösung steht in der Beschreibung.
+154
+00:08:15,488 --> 00:08:17,727
+Rechne es aus, die Lösung
+steht in der Beschreibung!
 
-131
-00:08:34,015 --> 00:08:37,576
+155
+00:08:21,377 --> 00:08:23,463
+Eine Sache stimmt aber noch nicht:
+
+156
+00:08:23,513 --> 00:08:26,235
 Unser Turm würde nach dieser
-Rechnung ewig weiterschwingen.
+Rechnung ewig weiterschwingen!
 
-132
-00:08:37,626 --> 00:08:39,534
+157
+00:08:26,285 --> 00:08:28,112
 In Wirklichkeit kommt er zur Ruhe.
 
-133
-00:08:39,584 --> 00:08:42,954
-Warum, und wie schnell,
-klären wir in Vorlesung zwei.
+158
+00:08:28,162 --> 00:08:29,801
+Warum, und wie schnell?
+
+159
+00:08:29,851 --> 00:08:31,312
+Das klären wir in Vorlesung zwei.
