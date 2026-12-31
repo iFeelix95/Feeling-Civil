@@ -6,9 +6,9 @@ Sprechertext mit Bildidee. Lösung der Schlussaufgabe steht ganz unten.
 
 *Bild: Wasserturm in der Abenddämmerung, ein Seil zieht ihn zur Seite und wird gekappt*
 
-Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!
+Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt kappen wir das Seil.
 
-Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!
+Er schwingt! Und jetzt wird es spannend. Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!
 
 Woher weiß der Turm das? Genau das rechnest du heute selbst aus. Und du brauchst dafür nur zwei Zahlen!
 
@@ -32,11 +32,11 @@ Und das Schöne ist: Um die Lage der Masse zu beschreiben, genügt eine einzige 
 
 Die Steifigkeit kennst du schon, und zwar aus der Baustatik! Der Schaft ist nichts anderes als ein Kragarm. Eine Kraft F an der Spitze verschiebt ihn um F mal h hoch drei, geteilt durch drei E I.
 
-Und Steifigkeit heißt: Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei!
+Und Steifigkeit heißt: Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei.
 
-Achte auf das hoch drei, das hat es in sich! Ein doppelt so hoher Schaft ist nicht etwa halb so steif. Er ist achtmal weicher!
+Achte auf das hoch drei, das hat es in sich! Ein doppelt so hoher Schaft ist nicht etwa halb so steif. Er ist achtmal weicher.
 
-Auch die Lagerung zählt. Nehmen wir einen Rahmen mit starrem Riegel und zwei eingespannten Stützen. Hier ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt also gleich, nur die Zahl für k ändert sich!
+Auch die Lagerung zählt. Nehmen wir einen Rahmen mit starrem Riegel und zwei eingespannten Stützen. Hier ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt also gleich, nur die Zahl für k ändert sich.
 
 ## 4. Die Bewegungsgleichung
 
@@ -50,7 +50,7 @@ Nach rechts zählen wir die Verschiebung positiv. Und jetzt kommt das zweite Ges
 
 Und wie groß sind diese Kräfte? Bei linear-elastischem Verhalten ist die Federkraft proportional zur Verschiebung. Und bei viskoser Dämpfung ist die Dämpfungskraft proportional zur Geschwindigkeit.
 
-Einsetzen, umstellen, fertig! Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Da ist sie: die Bewegungsgleichung!
+Einsetzen, umstellen, fertig! Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Und da ist sie. Die Bewegungsgleichung.
 
 Mathematisch ist das eine lineare Differentialgleichung zweiter Ordnung. Und für uns? Ein Kräftegleichgewicht, und zwar in jedem einzelnen Augenblick!
 
@@ -66,7 +66,7 @@ Und, hattest du es? Die Federkraft verschwindet in der Ruhelage, denn dort ist u
 
 *Bild: Masse hängt an einer senkrechten Feder, sinkt um die statische Verschiebung ab und schwingt um diese neue Lage*
 
-Moment mal, wo ist eigentlich das Eigengewicht geblieben? Gute Frage! Schauen wir auf eine Masse, die senkrecht an einer Feder hängt.
+Moment mal? Wo ist eigentlich das Eigengewicht geblieben? Gute Frage! Schauen wir auf eine Masse, die senkrecht an einer Feder hängt.
 
 Ihr Gewicht dehnt die Feder um die statische Verschiebung. Und genau in dieser Lage heben sich Gewicht und Federkraft auf.
 
@@ -82,7 +82,7 @@ Was bleibt übrig? m mal Beschleunigung plus k mal u ist gleich null. Teilen wir
 
 Jetzt kommt ein kleines Rätsel! Welche Funktion ergibt beim zweimaligen Ableiten wieder sich selbst, nur mit einem negativen Faktor? Genau: Cosinus und Sinus!
 
-Probieren wir es aus! Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Und der Vergleich zeigt: Omega Quadrat muss k durch m sein!
+Probieren wir es aus! Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Und der Vergleich zeigt: Omega Quadrat muss k durch m sein.
 
 Und das ist es, das wichtigste Ergebnis dieser Vorlesung! Die Eigenkreisfrequenz ist die Wurzel aus k durch m.
 
@@ -114,17 +114,17 @@ Und wie lange dauert eine volle Schwingung? Das sagt uns die Periode T, und sie 
 
 So, genug Theorie, jetzt rechnen wir unseren Turm durch! Der gefüllte Behälter wiegt zweihundert Tonnen. Der Schaft ist zwanzig Meter hoch und aus Stahlbeton. E und I stehen im Bild.
 
-Schritt eins: die Steifigkeit. Drei E I durch h hoch drei, das sind rund zwanzigtausend Kilonewton pro Meter!
+Schritt eins: die Steifigkeit. Drei E I durch h hoch drei, das sind rund zwanzigtausend Kilonewton pro Meter.
 
-Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!
+Achtung, hier macht man leicht einen Fehler. Die Einheiten. Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!
 
 Und was heißt das? Zehn durch zwei Pi, das sind rund eins Komma sechs Hertz. Eine Schwingung dauert also nur etwa null Komma sechs Sekunden. Schau hin: Genau so schnell schwingt unser Turm!
 
-Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter.
+Jetzt der Start. Der Turm ist zwei Zentimeter ausgelenkt und schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter.
 
 Und Pythagoras liefert die Amplitude: zwei Komma fünf Zentimeter!
 
-Klingt nach wenig? Von wegen! Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!
+Klingt nach wenig? Von wegen. Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!
 
 ## 11. Stimmt das Modell?
 
@@ -150,11 +150,11 @@ Drittens: glauben, doppelte Steifigkeit bedeute doppelte Frequenz. Falsch! Wegen
 
 *Bild: Der Weg als Landkarte: Tragwerk, Modell, Bewegungsgleichung, Lösung. Aufgabe bleibt am Ende stehen*
 
-Was haben wir heute geschafft? Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung verrät uns den Takt: die Wurzel aus k durch m!
+Was haben wir heute geschafft? Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung verrät uns den Takt: die Wurzel aus k durch m.
 
 Und jetzt du! Ein Rahmen trägt vierzig Tonnen und hat eine Steifigkeit von sechzehntausend Kilonewton pro Meter. Wie lange dauert eine Schwingung? Rechne es aus, die Lösung steht in der Beschreibung!
 
-Eine Sache stimmt aber noch nicht: Unser Turm würde nach dieser Rechnung ewig weiterschwingen! In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell? Das klären wir in Vorlesung zwei.
+Eine Sache stimmt aber noch nicht. Unser Turm würde nach dieser Rechnung ewig weiterschwingen! In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell? Das klären wir in Vorlesung zwei.
 
 ---
 

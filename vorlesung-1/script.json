@@ -2,12 +2,12 @@
 {
 "id": "a1",
 "kap": "Einstieg",
-"t": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt? Kappen wir das Seil!"
+"t": "Machen wir ein Experiment! Wir ziehen diesen Wasserturm mit einem Seil zur Seite. Und jetzt kappen wir das Seil."
 },
 {
 "id": "a2",
 "kap": "Einstieg",
-"t": "Er schwingt! Und jetzt wird es spannend: Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!"
+"t": "Er schwingt! Und jetzt wird es spannend. Ziehen wir stärker, schwingt er weiter aus. Aber der Takt? Der bleibt exakt gleich!"
 },
 {
 "id": "a3",
@@ -49,17 +49,17 @@
 {
 "id": "c2",
 "kap": "Die Steifigkeit",
-"t": "Und Steifigkeit heißt: Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei!"
+"t": "Und Steifigkeit heißt: Kraft durch Verschiebung. Also ist k gleich drei E I durch h hoch drei."
 },
 {
 "id": "c3",
 "kap": "Die Steifigkeit",
-"t": "Achte auf das hoch drei, das hat es in sich! Ein doppelt so hoher Schaft ist nicht etwa halb so steif. Er ist achtmal weicher!"
+"t": "Achte auf das hoch drei, das hat es in sich! Ein doppelt so hoher Schaft ist nicht etwa halb so steif. Er ist achtmal weicher."
 },
 {
 "id": "c4",
 "kap": "Die Steifigkeit",
-"t": "Auch die Lagerung zählt. Nehmen wir einen Rahmen mit starrem Riegel und zwei eingespannten Stützen. Hier ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt also gleich, nur die Zahl für k ändert sich!"
+"t": "Auch die Lagerung zählt. Nehmen wir einen Rahmen mit starrem Riegel und zwei eingespannten Stützen. Hier ist k gleich vierundzwanzig E I durch h hoch drei. Das Modell bleibt also gleich, nur die Zahl für k ändert sich."
 },
 {
 "id": "d1",
@@ -84,7 +84,7 @@
 {
 "id": "d5",
 "kap": "Die Bewegungsgleichung",
-"t": "Einsetzen, umstellen, fertig! Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Da ist sie: die Bewegungsgleichung!"
+"t": "Einsetzen, umstellen, fertig! Trägheit plus Dämpfung plus Steifigkeit ist gleich Last. Und da ist sie. Die Bewegungsgleichung."
 },
 {
 "id": "d6",
@@ -104,7 +104,7 @@
 {
 "id": "f1",
 "kap": "Und das Eigengewicht?",
-"t": "Moment mal, wo ist eigentlich das Eigengewicht geblieben? Gute Frage! Schauen wir auf eine Masse, die senkrecht an einer Feder hängt."
+"t": "Moment mal? Wo ist eigentlich das Eigengewicht geblieben? Gute Frage! Schauen wir auf eine Masse, die senkrecht an einer Feder hängt."
 },
 {
 "id": "f2",
@@ -134,7 +134,7 @@
 {
 "id": "g4",
 "kap": "Die Lösung",
-"t": "Probieren wir es aus! Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Und der Vergleich zeigt: Omega Quadrat muss k durch m sein!"
+"t": "Probieren wir es aus! Leiten wir Cosinus omega t zweimal ab, entsteht der Faktor minus omega Quadrat. Und der Vergleich zeigt: Omega Quadrat muss k durch m sein."
 },
 {
 "id": "g5",
@@ -185,13 +185,13 @@
 {
 "id": "j2",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Schritt eins: die Steifigkeit. Drei E I durch h hoch drei, das sind rund zwanzigtausend Kilonewton pro Meter!",
-"say": "Schritt eins: die Steifigkeit. Drei E I, durch Ha hoch drei, das sind rund zwanzigtausend Kilo-Njuten pro Meter!"
+"t": "Schritt eins: die Steifigkeit. Drei E I durch h hoch drei, das sind rund zwanzigtausend Kilonewton pro Meter.",
+"say": "Schritt eins: die Steifigkeit. Drei E I, durch Ha hoch drei, das sind rund zwanzigtausend Kilo-Njuten pro Meter."
 },
 {
 "id": "j3",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Achtung, hier macht man leicht einen Fehler: die Einheiten! Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!"
+"t": "Achtung, hier macht man leicht einen Fehler. Die Einheiten. Wir nehmen Newton und Kilogramm. Zwanzig Millionen durch zweihunderttausend, das ist hundert. Jetzt noch die Wurzel, und da ist sie: zehn Radiant pro Sekunde!"
 },
 {
 "id": "j4",
@@ -201,7 +201,7 @@
 {
 "id": "j5",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Jetzt der Start: Der Turm ist zwei Zentimeter ausgelenkt und schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter."
+"t": "Jetzt der Start. Der Turm ist zwei Zentimeter ausgelenkt und schwingt gerade mit fünfzehn Zentimetern pro Sekunde nach außen. Der zweite Anteil ist dann fünfzehn durch zehn, also eins Komma fünf Zentimeter."
 },
 {
 "id": "j6",
@@ -211,8 +211,8 @@
 {
 "id": "j7",
 "kap": "Beispiel: unser Wasserturm",
-"t": "Klingt nach wenig? Von wegen! Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!",
-"say": "Klingt nach wenig? Von wegen! Mal Steifigkeit sind das fünfhundert Kilo-Njuten an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilo-Njuten-Meter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!"
+"t": "Klingt nach wenig? Von wegen. Mal Steifigkeit sind das fünfhundert Kilonewton an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilonewtonmeter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!",
+"say": "Klingt nach wenig? Von wegen. Mal Steifigkeit sind das fünfhundert Kilo-Njuten an der Spitze. Mal zwanzig Meter Höhe ergibt das zehntausend Kilo-Njuten-Meter am Fuß. Aus einer Schwingung ist eine Bemessungsgröße geworden!"
 },
 {
 "id": "k1",
@@ -248,7 +248,7 @@
 {
 "id": "m1",
 "kap": "Zusammenfassung",
-"t": "Was haben wir heute geschafft? Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung verrät uns den Takt: die Wurzel aus k durch m!"
+"t": "Was haben wir heute geschafft? Aus dem Tragwerk wurde ein Modell mit Masse, Dämpfung und Steifigkeit. Newton lieferte die Bewegungsgleichung. Und ihre Lösung verrät uns den Takt: die Wurzel aus k durch m."
 },
 {
 "id": "m2",
@@ -259,6 +259,6 @@
 {
 "id": "m3",
 "kap": "Zusammenfassung",
-"t": "Eine Sache stimmt aber noch nicht: Unser Turm würde nach dieser Rechnung ewig weiterschwingen! In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell? Das klären wir in Vorlesung zwei."
+"t": "Eine Sache stimmt aber noch nicht. Unser Turm würde nach dieser Rechnung ewig weiterschwingen! In Wirklichkeit kommt er zur Ruhe. Warum, und wie schnell? Das klären wir in Vorlesung zwei."
 }
 ]
