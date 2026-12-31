@@ -13,7 +13,7 @@ P={
 "c3":[o(0,21,.3),n("Er ist achtmal weicher.")],
 "c4":[o(0,15,.3),n("Hier ist k gleich vierundzwanzig E I durch h hoch drei.",say="Hier ist Kah gleich vierundzwanzig Eh, Ih durch Hah hoch drei."),n("Das Modell bleibt also gleich, nur die Zahl für k ändert sich.",say="Das Modell bleibt also gleich, nur die Zahl für Kah ändert sich.")],
 "d2":[o(0,8,.75),o(8,None)],
-"d5":[o(0,11,.4),n("Da ist sie.",pause=.55),n("Die Bewegungsgleichung.")],
+"d5":[o(0,11,.4),n("Und da ist sie.",pause=.55),n("Die Bewegungsgleichung.")],
 "f1":[n("Moment mal?","frage",.4),n("Wo ist eigentlich das Eigengewicht geblieben?","frage",.35),o(8,None)],
 "g2":[o(0,3,.35),n("m mal Beschleunigung plus k mal u ist gleich null.",say="Emm mal Beschleunigung plus Kah mal Uh ist gleich null."),n("Teilen wir durch m, dann sehen wir: Die Beschleunigung ist minus k durch m mal u.",say="Teilen wir durch Emm, dann sehen wir: Die Beschleunigung ist minus Kah durch Emm mal Uh.")],
 "g4":[o(0,17,.35),n("Und der Vergleich zeigt: Omega Quadrat muss k durch m sein.",say="Und der Vergleich zeigt: Omega Quadrat muss Kah durch Emm sein.")],
