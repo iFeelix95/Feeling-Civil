@@ -6,3 +6,4 @@
 - `words.py i n` misst Wortzeiten, damit Bilder genau zum Wort erscheinen (`words.json`)
 - `lecture.js` Szenen, `formel.js` Formelsatz, `art.js` Illustrationen, `lib.js` Grundformen
 - `bash build.sh` baut `vorlesung-1.mp4` und `untertitel_de.srt`
+- `korrektur/` enthält die Betonungskorrekturen: `plan.py` Sätze und Pausen, `wahl.py` gewählte Varianten, `hoerprobe.py` Hörprobe mit Satz davor und danach
